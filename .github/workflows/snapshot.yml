@@ -81,6 +81,10 @@ jobs:
               gh workflow run san-francisco.yml --repo "$GITHUB_REPOSITORY" --ref main || true
               gh workflow run california.yml --repo "$GITHUB_REPOSITORY" --ref main || true
             fi
+            # Hourly health check (health.yml) after the :30 snapshot.
+            if [ $(( $(cat "$RUNNER_TEMP/last_slot") % 3600 / 60 )) -eq 30 ]; then
+              gh workflow run health.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+            fi
             git add --sparse snapshots
             if ! git diff --cached --quiet; then
               git commit -q -m "snapshot $(date -u +%Y-%m-%dT%H:%MZ)"

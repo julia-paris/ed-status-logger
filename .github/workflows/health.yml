@@ -1,0 +1,114 @@
+name: health
+
+# Checks every hour that the loggers are still working and opens a GitHub
+# issue (GitHub emails the repo owner) when one stops; closes it when it
+# recovers.
+#
+# - Snapshot sources (snapshots/<source>/...): alert when a source has no
+#   snapshot in the last STALE_MIN minutes (default 120, i.e. 8 missed runs).
+#   If every source is stale, the snapshot loop itself has stopped.
+# - Weekly re-pulls (orange-county, san-francisco, california): alert when the
+#   latest run failed.
+#
+# Started hourly by the snapshot loop (GitHub's cron is unreliable here) and by
+# the cron below as a fallback, which also catches a stopped loop.
+
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+concurrency:
+  group: health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check sources and open or close issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SOURCES: "maryland newyork georgia sandiego"
+          WEEKLY: "orange-county san-francisco california"
+          STALE_MIN: "120"
+        run: |
+          now=$(date -u +%s)
+          # If the API is not answering, stop here rather than raise false alarms.
+          gh api "repos/$REPO" --jq .name > /dev/null || { echo "GitHub API not answering"; exit 1; }
+
+          # issue "$title" "$body": open one unless an open issue has this title
+          alert() {
+            n=$(gh issue list -R "$REPO" --state open --json number,title \
+                  --jq ".[] | select(.title == \"$1\") | .number" | head -1)
+            if [ -z "$n" ]; then
+              gh issue create -R "$REPO" --title "$1" --body "$2"
+              echo "opened: $1"
+            else
+              echo "already open (#$n): $1"
+            fi
+          }
+          # resolve "$title" "$comment": close the open issue with this title
+          resolve() {
+            n=$(gh issue list -R "$REPO" --state open --json number,title \
+                  --jq ".[] | select(.title == \"$1\") | .number" | head -1)
+            if [ -n "$n" ]; then
+              gh issue close "$n" -R "$REPO" --comment "$2"
+              echo "closed #$n: $1"
+            fi
+          }
+
+          stale_all=1
+          for s in $SOURCES; do
+            latest=""
+            # today's folder, then yesterday's
+            for d in $(date -u +%Y/%m/%d) $(date -u -d yesterday +%Y/%m/%d); do
+              latest=$(gh api "repos/$REPO/contents/snapshots/$s/$d" --jq '.[].name' 2>/dev/null \
+                         | sort | tail -1)
+              [ -n "$latest" ] && break
+            done
+            stamp=${latest%%.*}                       # 20261209T014501Z
+            if [ -n "$stamp" ]; then
+              t=$(date -u -d "${stamp:0:4}-${stamp:4:2}-${stamp:6:2} ${stamp:9:2}:${stamp:11:2}:${stamp:13:2}" +%s)
+              age=$(( (now - t) / 60 ))
+              when="${stamp:0:4}-${stamp:4:2}-${stamp:6:2} ${stamp:9:2}:${stamp:11:2} UTC"
+            else
+              age=999999
+              when="none in the last two days"
+            fi
+            title="Logger alert: $s snapshots stopped"
+            echo "$s: latest $when ($age min ago)"
+            if [ "$age" -gt "$STALE_MIN" ]; then
+              alert "$title" "No **$s** snapshot for more than $STALE_MIN minutes. Latest: $when. Check the latest [snapshot run](https://github.com/$REPO/actions/workflows/snapshot.yml) log for \`[$s] FAILED\` lines. This issue closes itself when snapshots resume."
+            else
+              stale_all=0
+              resolve "$title" "Snapshots resumed (latest: $when)."
+            fi
+          done
+
+          title="Logger alert: snapshot loop stopped"
+          if [ "$stale_all" -eq 1 ]; then
+            alert "$title" "No source has a snapshot in the last $STALE_MIN minutes, so the snapshot loop has probably stopped. Restart it from the [snapshot workflow](https://github.com/$REPO/actions/workflows/snapshot.yml) (Run workflow)."
+          else
+            resolve "$title" "Snapshots resumed."
+          fi
+
+          for w in $WEEKLY; do
+            c=$(gh run list -R "$REPO" --workflow "$w.yml" -L 1 --json conclusion,status,url \
+                  --jq '.[0] | "\(.status) \(.conclusion) \(.url)"' 2>/dev/null)
+            echo "$w: $c"
+            title="Logger alert: $w weekly pull failed"
+            set -- $c
+            if [ "$1" = "completed" ] && [ "$2" = "failure" ]; then
+              alert "$title" "The latest **$w** weekly re-pull failed: $3"
+            elif [ "$1" = "completed" ] && [ "$2" = "success" ]; then
+              resolve "$title" "The latest $w re-pull succeeded."
+            fi
+          done

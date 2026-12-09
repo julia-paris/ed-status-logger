@@ -10,6 +10,7 @@ history builds up over time (later pulls replace earlier values for the same key
   sac_apot_monthly_system.csv     year, month: same, county-wide
   sac_apot_weekly_ranges.csv      week, hospital, APOT range (e.g. "> 20 to <= 60" minutes): patient count
   sac_apot_weekly_p90.csv         week, hospital: 90th percentile APOT, transfers with a completed ePCR
+                                  (the layer's count field is "Patient_Count" from late Nov 2026)
 
 Monthly layers give no year; it is taken as the year of the pull (or the year before, for a month later
 than the current one). No diversion data is published for Sacramento.
@@ -90,7 +91,9 @@ def main():
 
     wp = [{"week": a["Week_Number_Year"], "hospital": a["Destination_Hospital"],
            "apot_p90": a["APOT_90th_Percentile_in_Minutes_per_Hospital"],
-           "transfers_with_epcr": a["Count_of_Patient_Transfer_of_Care_with_Completed_ePCR"]}
+           # renamed to Patient_Count in the layer in late Nov 2026
+           "transfers_with_epcr": a.get("Count_of_Patient_Transfer_of_Care_with_Completed_ePCR",
+                                        a.get("Patient_Count"))}
           for a in layer("EMS_Dashboard")]
     merge("sac_apot_weekly_p90.csv", ["week", "hospital", "apot_p90", "transfers_with_epcr"], ["week", "hospital"], wp)
 
