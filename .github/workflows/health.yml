@@ -70,8 +70,9 @@ jobs:
             latest=""
             # today's folder, then yesterday's
             for d in $(date -u +%Y/%m/%d) $(date -u -d yesterday +%Y/%m/%d); do
-              latest=$(gh api "repos/$REPO/contents/snapshots/$s/$d" --jq '.[].name' 2>/dev/null \
-                         | sort | tail -1)
+              # a missing folder answers 404 (with an error body): keep only snapshot file names
+              names=$(gh api "repos/$REPO/contents/snapshots/$s/$d" --jq '.[].name' 2>/dev/null) || names=""
+              latest=$(printf '%s\n' "$names" | grep -E '^[0-9]{8}T[0-9]{6}Z' | sort | tail -1 || true)
               [ -n "$latest" ] && break
             done
             stamp=${latest%%.*}                       # 20261209T014501Z
