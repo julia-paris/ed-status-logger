@@ -1113,8 +1113,8 @@ St. Joseph Hospital,ED,2017-03-09 16:03:00,2017-03-09 18:03:00,121,BL,MS,aw,
 ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2017-03-09 17:19:00,2017-03-09 19:19:00,121,Sally S.,Imam,Ross,
 ORANGE COUNTY GLOBAL MEDICAL CENTER,Trauma,2017-03-09 19:04:00,2017-03-09 20:52:00,109,BURCHELL,jen,Ross,
 ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2017-03-09 19:23:00,2017-03-09 20:51:00,89,Manny,robert,Kristin,
-UCI HEALTH - ORANGE,ED,2017-03-09 19:25:00,2017-03-09 21:25:00,121,chakravarthky,,Bailey,
-UCI HEALTH - ORANGE,Trauma,2017-03-09 19:25:00,2017-03-09 19:53:00,28,chakravarthky,,Bailey,
+UCI HEALTH - ORANGE,ED,2017-03-09 19:25:00,2017-03-09 21:25:00,121,Chakravarthky,,Bailey,
+UCI HEALTH - ORANGE,Trauma,2017-03-09 19:25:00,2017-03-09 19:53:00,28,Chakravarthky,,Bailey,
 HUNTINGTON BEACH HOSPITAL,ED,2017-03-09 21:11:00,2017-03-09 23:08:00,118,NGO,DELORIO,Girdley,
 UCI HEALTH - ORANGE,ED,2017-03-09 21:29:00,2017-03-09 23:29:00,121,Lahham,,Bailey,
 UCI HEALTH - ORANGE,ED,2017-03-09 23:30:00,2017-03-10 01:30:00,121,HOON,,Bailey,
@@ -1627,7 +1627,7 @@ Mission Hospital Laguna Beach,ED,2017-04-29 19:11:00,2017-04-29 20:51:00,101,JAN
 UCI HEALTH - ORANGE,ED,2017-04-29 20:14:00,2017-04-29 22:14:00,121,Chakravarthy,Bailey,Ocampo,
 UCI HEALTH - ORANGE,Trauma,2017-04-29 20:15:00,2017-04-29 21:24:00,70,Chakravarthy,Bailey,Ocampo,
 UCI HEALTH - ORANGE,ED,2017-04-29 22:20:00,2017-04-29 22:36:00,17,Chakravarthy,Bailey,Luna,
-UCI HEALTH - ORANGE,Trauma,2017-04-29 23:22:00,2017-04-30 01:37:00,135,chakravarthky,Bailey,CJOSE,"3 ORS RUNNING - DOWN PER JOE, LEKAWA, AND NEUROSURGERY"
+UCI HEALTH - ORANGE,Trauma,2017-04-29 23:22:00,2017-04-30 01:37:00,135,Chakravarthky,Bailey,CJOSE,"3 ORS RUNNING - DOWN PER JOE, LEKAWA, AND NEUROSURGERY"
 Anaheim Global Medical Center,ED,2017-04-30 00:29:00,2017-04-30 02:29:00,121,Cheri,Cheri,Norleen,Internal disaster
 Anaheim Global Medical Center,ED,2017-04-30 02:33:00,2017-04-30 04:33:00,121,Cherie,Norleen,Aura-Lee,Internal disaster
 Anaheim Global Medical Center,ED,2017-04-30 04:47:00,2017-04-30 06:47:00,121,cherrie,Norleen,Aaron,INTERNAL DISASTER!!
@@ -2546,8 +2546,8 @@ Saddleback Memorial Medical Center,ED,2017-10-03 13:55:00,2017-10-03 15:55:00,12
 UCI Health - Los Alamitos,ED,2017-10-03 13:59:00,2017-10-03 15:59:00,121,jOYCE,tina,cordova,
 St. Joseph Hospital,ED,2017-10-03 14:30:00,2017-10-03 16:30:00,121,GY,ss,ls,
 UCI Health - Los Alamitos,ED,2017-10-03 16:04:00,2017-10-03 18:04:00,121,jOYCE LEWIS,TINA WOLFERD,cordova,
-UCI HEALTH - ORANGE,ED,2017-10-03 18:29:00,2017-10-03 20:29:00,121,varvais,Lahham,Prince,
-UCI HEALTH - ORANGE,Trauma,2017-10-03 18:29:00,2017-10-03 20:05:00,97,varvais,Lahham,Prince,
+UCI HEALTH - ORANGE,ED,2017-10-03 18:29:00,2017-10-03 20:29:00,121,varvais,lahham,Prince,
+UCI HEALTH - ORANGE,Trauma,2017-10-03 18:29:00,2017-10-03 20:05:00,97,varvais,lahham,Prince,
 UCI HEALTH - ORANGE,ED,2017-10-03 20:31:00,2017-10-03 21:27:00,57,Dr.Fox,Barkauskas,cabacungan,
 Kaiser Anaheim,CT,2017-10-04 04:01:00,2017-10-04 05:35:00,95,MICHELLE M,CHAD M,llg,
 MISSION HOSPITAL MISSION VIEJO,ED,2017-10-04 14:58:00,2017-10-04 16:58:00,121,NORA,kelley,kmc,Four hour wait in lobby
@@ -3265,8 +3265,8 @@ Anaheim Regional Medical Center,ED,2017-12-26 18:55:00,2017-12-26 20:55:00,121,P
 Kaiser Anaheim,ED,2017-12-26 18:58:00,2017-12-26 20:58:00,121,HENRY,JUSTINE,jasmin,
 La Palma Intercommunity Hospital,ED,2017-12-26 18:59:00,2017-12-26 20:59:00,121,Rhoda,Dr Heilpern,Dexter,
 UCI Health - Los Alamitos,ED,2017-12-26 19:00:00,2017-12-26 21:00:00,121,Oneill/Keenan,"Nguyen, Lyn","Ercole, Debbie",
-UCI HEALTH - ORANGE,ED,2017-12-26 19:11:00,2017-12-26 21:11:00,121,Landorf,Hanadi,Carrie P,
-UCI HEALTH - ORANGE,Trauma,2017-12-26 19:11:00,2017-12-26 20:06:00,55,Langdorf,Hanadi,Carrie P,
+UCI HEALTH - ORANGE,ED,2017-12-26 19:11:00,2017-12-26 21:11:00,121,Landorf,Hanadi,Carrie p,
+UCI HEALTH - ORANGE,Trauma,2017-12-26 19:11:00,2017-12-26 20:06:00,55,Langdorf,Hanadi,Carrie p,
 UCI Health - Placentia-Linda,ED,2017-12-26 19:19:00,2017-12-26 21:19:00,121,Jenifer Mcaninch,,RHONDA SAUSEDO,
 Saddleback Memorial Medical Center,ED,2017-12-26 19:35:00,2017-12-26 21:35:00,121,Janice RN,lynn rn,ashlyn rn,
 ST. JUDE MEDICAL CENTER,ED,2017-12-26 19:48:00,2017-12-26 21:48:00,121,TROY GIDEON,Dr. E. Song,M. Golda,"All ED resources are saturated at this time, holding SDU and ICU patients"
@@ -5267,7 +5267,7 @@ UCI HEALTH - ORANGE,ED,2018-05-08 13:53:00,2018-05-08 15:53:00,121,Villareal,Ste
 Orange Coast Memorial Medical Center,ED,2018-05-08 14:20:00,2018-05-08 14:37:00,18,Dr. Tubbs,Nicole RN,Nicole RN,
 Orange Coast Memorial Medical Center,ED,2018-05-08 15:31:00,2018-05-08 16:15:00,45,Dr.kevin tubbs,"nicole bertolino,crn","Elena Solis,US",
 ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2018-05-08 15:54:00,2018-05-08 17:58:00,124,Sharon,Carols,april,All cath lab  beds being used at this time.
-UCI HEALTH - ORANGE,ED,2018-05-08 15:56:00,2018-05-08 17:56:00,121,Stepp,Lahham,po,
+UCI HEALTH - ORANGE,ED,2018-05-08 15:56:00,2018-05-08 17:56:00,121,Stepp,lahham,po,
 UCI HEALTH - ORANGE,ED,2018-05-08 17:59:00,2018-05-08 19:59:00,121,fox,Stepp,Stepp,
 Orange Coast Memorial Medical Center,ED,2018-05-08 19:55:00,2018-05-08 21:00:00,65,dr tom,jody,daniel,
 UCI HEALTH - ORANGE,ED,2018-05-08 20:01:00,2018-05-08 22:01:00,121,Katzer,Barkaukas,Barkaukas,
@@ -6306,7 +6306,7 @@ Orange Coast Memorial Medical Center,ED,2018-12-27 16:03:00,2018-12-27 16:52:00,
 UCI HEALTH - ORANGE,ED,2018-12-27 16:14:00,2018-12-27 18:14:00,121,Caballo,Langdorf,McGann,
 Saddleback Memorial Medical Center,ED,2018-12-27 17:13:00,2018-12-27 17:53:00,41,Rbolling,JRiedel,Rbolling rn,
 Anaheim Regional Medical Center,ED,2018-12-27 17:35:00,2018-12-27 19:35:00,121,m.oyos rn,dr. wali,M.OYOS,
-UCI HEALTH - ORANGE,ED,2018-12-27 18:18:00,2018-12-27 20:18:00,121,Cabalo,Lahham,McGann,
+UCI HEALTH - ORANGE,ED,2018-12-27 18:18:00,2018-12-27 20:18:00,121,Cabalo,lahham,McGann,
 UCI HEALTH - ORANGE,ED,2018-12-27 20:21:00,2018-12-27 20:56:00,35,Toohey,,Bailey,
 Kaiser Anaheim,ED,2018-12-27 20:39:00,2018-12-27 22:39:00,121,"A,OAKES",KORI,TAMMI,
 ORANGE COUNTY GLOBAL MEDICAL CENTER,Trauma,2018-12-27 22:18:00,2018-12-27 23:40:00,82,Manny,Daniel RN,Christina RN,
@@ -8393,7 +8393,7 @@ MISSION HOSPITAL MISSION VIEJO,ED,2019-07-24 20:39:00,2019-07-24 22:39:00,121,ju
 Saddleback Memorial Medical Center,ED,2019-07-24 20:42:00,2019-07-24 22:42:00,121,reidel,tran,Apelo,
 UCI HEALTH - ORANGE,ED,2019-07-24 21:04:00,2019-07-24 23:04:00,121,Angel,Sakaria,mojica,
 MISSION HOSPITAL MISSION VIEJO,ED,2019-07-24 22:47:00,2019-07-25 00:47:00,121,kathy,JULIE,Odessa,ed sat
-UCI HEALTH - ORANGE,ED,2019-07-24 23:07:00,2019-07-25 01:07:00,121,Bailey,Lahham,delgadillo,
+UCI HEALTH - ORANGE,ED,2019-07-24 23:07:00,2019-07-25 01:07:00,121,Bailey,lahham,delgadillo,
 MISSION HOSPITAL MISSION VIEJO,ED,2019-07-25 00:51:00,2019-07-25 02:09:00,78,Kathy K.,julie mackie,CAS,short 2 RN
 Anaheim Regional Medical Center,ED,2019-07-25 07:57:00,2019-07-25 09:57:00,121,lisa hahn,C MADSEN,C MADSEN,SHORT STAFFED /CRITICAL PTS
 West Anaheim Medical Center,Cardiac,2019-07-25 08:36:00,2019-08-21 07:01:00,38785,JASON,Leo,Danika,WE ARE NOT STEMI/ROSC RECEIVING
@@ -8837,7 +8837,7 @@ UCI HEALTH - ORANGE,ED,2019-09-25 16:50:00,2019-09-25 18:50:00,121,nancy,wray,Po
 UCI HEALTH - ORANGE,ED,2019-09-25 18:52:00,2019-09-25 19:53:00,61,nancy,mccoy,Polinski,
 MISSION HOSPITAL MISSION VIEJO,ED,2019-09-25 19:02:00,2019-09-25 21:02:00,121,"Christina Dodge, Charge RN",teri covert,"Lanise, House Supervisor",
 MISSION HOSPITAL MISSION VIEJO,ED,2019-09-25 21:09:00,2019-09-25 22:26:00,78,fz,jm,cr,
-UCI HEALTH - ORANGE,ED,2019-09-26 15:41:00,2019-09-26 17:06:00,85,Mary Olivas,Lahham,reissmueller,
+UCI HEALTH - ORANGE,ED,2019-09-26 15:41:00,2019-09-26 17:06:00,85,Mary Olivas,lahham,reissmueller,
 West Anaheim Medical Center,ED,2019-09-26 21:50:00,2019-09-26 22:36:00,47,Jaon Sydenham,Diana J,Shellbie C,"Unable to process labs since 1500, unable to dispo patients"
 MISSION HOSPITAL MISSION VIEJO,ED,2019-09-26 22:24:00,2019-09-27 00:24:00,121,ADMIN,Farrah,ANG,"total 1:1 = 5, code stroke x 2, full arrest, sedation , PICU Hold, short 4 RN's busy lobby"
 UCI HEALTH - ORANGE,ED,2019-09-27 11:59:00,2019-09-27 13:59:00,121,Cabalo,Olivas,765,
@@ -10166,7 +10166,7 @@ West Anaheim Medical Center,ED,2020-02-15 16:51:00,2020-02-15 18:51:00,121,Marsh
 Anaheim Global Medical Center,ED,2020-02-15 17:23:00,2020-02-15 19:23:00,121,Theresa DON,Fernando and Garlan,Marichris,
 UCI HEALTH - ORANGE,ED,2020-02-15 17:28:00,2020-02-15 19:28:00,121,mattis,Smart,LE,
 UCI HEALTH - ORANGE,Trauma,2020-02-15 18:03:00,2020-02-15 18:37:00,35,mattis,Smart,LE,
-UCI HEALTH - ORANGE,ED,2020-02-15 19:32:00,2020-02-15 20:18:00,47,Castro,Lahham,borja,
+UCI HEALTH - ORANGE,ED,2020-02-15 19:32:00,2020-02-15 20:18:00,47,Castro,lahham,borja,
 Garden Grove Hospital and Medical Center,CT,2020-02-16 04:13:00,2020-02-16 04:31:00,19,"Joel Diwa, House Supervisor",Dr Phillip Le,"Chris Reyes, Charge Nurse",
 Garden Grove Hospital and Medical Center,CT,2020-02-16 04:37:00,2020-02-16 09:18:00,282,"Joel Diwa, House Supervisor",Dr Phillip Le,"Chris Reyes, Charge Nurse",
 Foothill Regional Medical Center,CT,2020-02-16 07:25:00,2020-02-18 06:51:00,2847,ERIC,DR. THOMAS,RAY,
@@ -10263,7 +10263,7 @@ UCI HEALTH - ORANGE,ED,2020-02-25 13:57:00,2020-02-25 15:57:00,121,Langdorf,Reis
 Anaheim Global Medical Center,ED,2020-02-25 14:56:00,2020-02-25 16:56:00,121,susan,Teresa,Erick,
 UCI HEALTH - ORANGE,ED,2020-02-25 16:00:00,2020-02-25 18:00:00,121,Huddleston,Langdorf,Cabalo,
 Anaheim Global Medical Center,ED,2020-02-25 17:00:00,2020-02-25 18:27:00,88,Theresa DON,Dr.Najand,Brittany RN,
-UCI HEALTH - ORANGE,ED,2020-02-25 18:08:00,2020-02-25 20:08:00,121,Nicole,Lahham,719,
+UCI HEALTH - ORANGE,ED,2020-02-25 18:08:00,2020-02-25 20:08:00,121,Nicole,lahham,719,
 West Anaheim Medical Center,Cardiac,2020-02-25 18:36:00,2020-02-25 20:42:00,127,jenny,Jenn,Ariel,
 Kaiser Anaheim,ED,2020-02-25 18:48:00,2020-02-25 20:48:00,121,JEFF YU,CAROLINE,L.INGRAM,
 UCI HEALTH - ORANGE,ED,2020-02-25 20:10:00,2020-02-25 22:10:00,121,Lahham,Reissmueller,reissmueller,
@@ -10278,7 +10278,7 @@ UCI Health - Los Alamitos,ED,2020-02-26 18:53:00,2020-02-26 20:53:00,121,Judt Ch
 ST. JUDE MEDICAL CENTER,ED,2020-02-26 19:24:00,2020-02-26 21:24:00,121,"NIVCHTER, MD","GIDEON, RN","S. OCHOA, RN",
 MISSION HOSPITAL MISSION VIEJO,ED,2020-02-26 21:59:00,2020-02-26 23:59:00,121,LS,farah,CG,"HOLDING 3 DSU, 2 CT, 2 PT AND ALL OTHERS THAT WILL BE ADMITTED FLOORS NOT STAFFED"
 UCI HEALTH - ORANGE,ED,2020-02-27 22:46:00,2020-02-28 00:46:00,121,Angel,Sudario,ranier,
-UCI HEALTH - ORANGE,Trauma,2020-02-27 23:24:00,2020-02-27 23:45:00,22,Bailey,Lahham,borja,
+UCI HEALTH - ORANGE,Trauma,2020-02-27 23:24:00,2020-02-27 23:45:00,22,Bailey,lahham,borja,
 UCI HEALTH - ORANGE,ED,2020-02-28 00:50:00,2020-02-28 02:50:00,121,Bailey,mccoy,borja,
 Garden Grove Hospital and Medical Center,CT,2020-02-28 07:52:00,2020-02-28 09:53:00,122,AMY DELA CRUZ,,francis,MAINTENANCE FOR 2 HOURS 8AM TO 10AM
 Anaheim Global Medical Center,Cardiac,2020-02-28 09:31:00,2020-02-28 14:10:00,280,charlie,Theresa,charlie,DOWN TO STEMI per Cath Lab
@@ -10896,7 +10896,7 @@ Anaheim Regional Medical Center,ED,2020-06-25 18:59:00,2020-06-25 20:59:00,121,H
 UCI HEALTH - ORANGE,ED,2020-06-25 20:14:00,2020-06-25 22:14:00,121,Bailey,Roh,XAVIER,
 Kaiser Anaheim,ED,2020-06-25 20:19:00,2020-06-25 22:19:00,121,jeff,EVAN,ARMANDO,
 Anaheim Regional Medical Center,ED,2020-06-25 21:02:00,2020-06-25 23:02:00,121,HW,dr lin,HW,
-UCI HEALTH - ORANGE,ED,2020-06-25 22:18:00,2020-06-26 00:18:00,121,ROH,Lahham,XAVIER,
+UCI HEALTH - ORANGE,ED,2020-06-25 22:18:00,2020-06-26 00:18:00,121,ROH,lahham,XAVIER,
 La Palma Intercommunity Hospital,ED,2020-06-26 00:17:00,2020-06-26 02:17:00,121,STANZER,Lim,RJ,
 UCI HEALTH - ORANGE,ED,2020-06-26 00:20:00,2020-06-26 02:20:00,121,SMART,Bailey,XAVIER,
 West Anaheim Medical Center,ED,2020-06-26 07:50:00,2020-06-26 09:50:00,121,JASON,Marshon,Ariel,
@@ -11806,7 +11806,7 @@ Saddleback Memorial Medical Center,INT,2020-09-03 16:06:00,2020-09-03 21:00:00,2
 West Anaheim Medical Center,Cardiac,2020-09-03 17:40:00,2020-09-03 18:48:00,69,Leo,Emma cath lab,Alfonso,Down for STEMI receiving due to procedure
 Saddleback Memorial Medical Center,ED,2020-09-04 14:27:00,2020-09-04 16:27:00,121,jr,house sup,eh,
 UCI HEALTH - ORANGE,ED,2020-09-04 14:43:00,2020-09-04 16:43:00,121,Lahham,,765,
-UCI HEALTH - ORANGE,ED,2020-09-04 16:53:00,2020-09-04 18:37:00,105,Shandra,Lahham,719,
+UCI HEALTH - ORANGE,ED,2020-09-04 16:53:00,2020-09-04 18:37:00,105,Shandra,lahham,719,
 South Coast Global Medical Center,CT,2020-09-05 14:10:00,2020-09-05 17:41:00,212,Gilda,Benavides,JOSE,
 Chapman Global Medical Center,CT,2020-09-05 21:15:00,2020-09-06 08:57:00,703,DS,AH,ds,Technician arrival pending. CT Overheated and no longer functioning
 West Anaheim Medical Center,Cardiac,2020-09-06 02:05:00,2020-09-06 02:50:00,46,JASON SYDENHAM,Gene,Brittnee Pawluk,
@@ -12476,7 +12476,7 @@ Kaiser Anaheim,ED,2020-11-30 16:59:00,2020-11-30 18:59:00,121,caroline rn,JEFF Y
 ST. JUDE MEDICAL CENTER,ED,2020-11-30 18:02:00,2020-11-30 20:02:00,121,DR MCKAY,julie kim,Emily R,
 Anaheim Global Medical Center,ED,2020-11-30 18:28:00,2020-11-30 20:28:00,121,TE,nm,NM,
 UCI HEALTH - ORANGE,ED,2020-11-30 18:37:00,2020-11-30 20:37:00,121,sepi Riesmuller RN,Lahham MD,Peter McGann,
-UCI HEALTH - ORANGE,Trauma,2020-11-30 18:46:00,2020-11-30 20:12:00,87,reismuller,Lahham,McGann,
+UCI HEALTH - ORANGE,Trauma,2020-11-30 18:46:00,2020-11-30 20:12:00,87,reismuller,lahham,McGann,
 West Anaheim Medical Center,ED,2020-11-30 18:47:00,2020-11-30 20:47:00,121,KEITH,JASON,abi,
 Kaiser Anaheim,ED,2020-11-30 19:02:00,2020-11-30 21:02:00,121,jeff,CAROLINE,ARMANDO,
 Anaheim Regional Medical Center,ED,2020-11-30 19:24:00,2020-11-30 21:24:00,121,amy baker,,amy baker,
@@ -13510,7 +13510,7 @@ UCI Health - Los Alamitos,ED,2020-12-29 08:31:00,2020-12-29 10:31:00,121,Jeff Ro
 Anaheim Global Medical Center,ED,2020-12-29 08:32:00,2020-12-29 10:32:00,121,TE,dr.stever,BB,
 UCI Health - Fountain Valley,ED,2020-12-29 08:43:00,2020-12-29 09:46:00,63,MS,df,al,
 West Anaheim Medical Center,Cardiac,2020-12-29 08:49:00,2020-12-29 10:24:00,95,Steve RN,,Elliott EMT,
-UCI HEALTH - ORANGE,ED,2020-12-29 09:00:00,2020-12-29 09:08:00,9,Huddleston,Lahham,McGann,
+UCI HEALTH - ORANGE,ED,2020-12-29 09:00:00,2020-12-29 09:08:00,9,Huddleston,lahham,McGann,
 La Palma Intercommunity Hospital,ED,2020-12-29 09:44:00,2020-12-29 11:44:00,121,HILDA,jackie,ls,
 West Anaheim Medical Center,ED,2020-12-29 09:51:00,2020-12-29 11:51:00,121,Steve RN,,Elliott EMT,
 Garden Grove Hospital and Medical Center,ED,2020-12-29 10:22:00,2020-12-29 12:22:00,121,steve mccain,,"Abed,rn",
@@ -13523,7 +13523,7 @@ La Palma Intercommunity Hospital,ED,2020-12-29 11:46:00,2020-12-29 13:46:00,121,
 West Anaheim Medical Center,ED,2020-12-29 12:01:00,2020-12-29 14:01:00,121,Jourdin RN,,Elliott EMT,
 Kaiser Anaheim,ED,2020-12-29 12:21:00,2020-12-29 14:21:00,121,ELIZABETH GONZALEZ,Traci Fletchall,LEWIS WILLIAMS,
 Garden Grove Hospital and Medical Center,ED,2020-12-29 12:24:00,2020-12-29 14:24:00,121,Abed,,STEVE,
-UCI HEALTH - ORANGE,ED,2020-12-29 12:26:00,2020-12-29 14:26:00,121,Huddleston,Lahham,Polinski,
+UCI HEALTH - ORANGE,ED,2020-12-29 12:26:00,2020-12-29 14:26:00,121,Huddleston,lahham,Polinski,
 Anaheim Regional Medical Center,ED,2020-12-29 12:30:00,2020-12-29 14:30:00,121,DR CHANG,,"VAN, RN",
 Anaheim Global Medical Center,ED,2020-12-29 12:39:00,2020-12-29 14:39:00,121,TE,BB,BB,
 UCI Health - Fountain Valley,ED,2020-12-29 12:40:00,2020-12-29 14:40:00,121,MS,al,kb,
@@ -13630,7 +13630,7 @@ HUNTINGTON BEACH HOSPITAL,ED,2020-12-30 11:39:00,2020-12-30 13:39:00,121,John,PA
 La Palma Intercommunity Hospital,ED,2020-12-30 12:00:00,2020-12-30 14:00:00,121,STANZER,Lim,mical,
 UCI Health - Fountain Valley,ED,2020-12-30 12:08:00,2020-12-30 14:08:00,121,Amy Lewis,Rendi Solis,al,Multiple ICU holds in ED
 Anaheim Global Medical Center,ED,2020-12-30 12:30:00,2020-12-30 14:30:00,121,TE,BJ,BB,
-UCI HEALTH - ORANGE,ED,2020-12-30 12:38:00,2020-12-30 14:38:00,121,Cabalo,Lahham,Polinski,
+UCI HEALTH - ORANGE,ED,2020-12-30 12:38:00,2020-12-30 14:38:00,121,Cabalo,lahham,Polinski,
 HOAG HOSPITAL NEWPORT BEACH,ED,2020-12-30 12:43:00,2020-12-30 14:43:00,121,Nancy Rios,Dr. Houpt,CYndie Strader,
 West Anaheim Medical Center,ED,2020-12-30 13:00:00,2020-12-30 15:00:00,121,Jayson RN,,Elliott EMT,
 Anaheim Regional Medical Center,ED,2020-12-30 13:12:00,2020-12-30 15:12:00,121,S. FEFEE,wali,erskine,
@@ -14596,8 +14596,8 @@ La Palma Intercommunity Hospital,CT,2021-06-02 21:23:00,2021-06-03 04:09:00,407,
 ORANGE COUNTY GLOBAL MEDICAL CENTER,INT,2021-06-03 00:03:00,2021-06-03 02:10:00,128,Derek Drake,Liz RN,Javier RN,
 Anaheim Global Medical Center,Cardiac,2021-06-04 09:12:00,2021-06-04 10:29:00,78,Tavonia DON,Fernando HS,Loan RN,
 Saddleback Memorial Medical Center,ED,2021-06-04 18:56:00,2021-06-04 20:16:00,81,rbOLLING RN,JRiedel,Rbolling rn,
-UCI HEALTH - ORANGE,ED,2021-06-04 22:03:00,2021-06-05 00:03:00,121,Johnson,Lahham,Munson,
-UCI HEALTH - ORANGE,ED,2021-06-05 00:05:00,2021-06-05 02:05:00,121,Johnson,Lahham,Munson,
+UCI HEALTH - ORANGE,ED,2021-06-04 22:03:00,2021-06-05 00:03:00,121,Johnson,lahham,Munson,
+UCI HEALTH - ORANGE,ED,2021-06-05 00:05:00,2021-06-05 02:05:00,121,Johnson,lahham,Munson,
 Saddleback Memorial Medical Center,ED,2021-06-05 07:31:00,2021-06-05 08:19:00,49,Rbolling,JReidel,Rbolling,
 Saddleback Memorial Medical Center,ED,2021-06-05 12:01:00,2021-06-05 13:24:00,83,Rbolling,JReidel,Rbolling rn,
 Saddleback Memorial Medical Center,ED,2021-06-05 15:43:00,2021-06-05 17:43:00,121,jeff,Jeff,rb,
@@ -14718,7 +14718,7 @@ Kaiser Anaheim,ED,2021-06-21 19:31:00,2021-06-21 21:31:00,121,lindly garcia,LANC
 MISSION HOSPITAL MISSION VIEJO,ED,2021-06-21 20:00:00,2021-06-21 22:00:00,121,kathy,Sheri,Brad,
 UCI Health - Los Alamitos,ED,2021-06-21 20:30:00,2021-06-21 21:39:00,69,ROBEY,SHAHI,licarte,"BED & VOLUME, HIGH ACUITY"
 Saddleback Memorial Medical Center,ED,2021-06-21 20:53:00,2021-06-21 22:53:00,121,Jeannine Fillhouer,Dr. Josh Bobko,Jeannine Fillhouer,
-UCI HEALTH - ORANGE,ED,2021-06-21 21:27:00,2021-06-21 23:27:00,121,Reissmueller,Lahham,reissmueller,
+UCI HEALTH - ORANGE,ED,2021-06-21 21:27:00,2021-06-21 23:27:00,121,Reissmueller,lahham,reissmueller,
 ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2021-06-21 21:57:00,2021-06-21 23:16:00,79,Vince Pham,"Khuu, MD",Sean Faulkner,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-06-21 22:05:00,2021-06-22 00:05:00,121,cathy,sj,CAS,
 UCI HEALTH - ORANGE,ED,2021-06-21 23:33:00,2021-06-22 00:33:00,61,Martinez MD,Borja RN,Luna RN,
@@ -15525,11 +15525,11 @@ Anaheim Regional Medical Center,CT,2021-08-10 05:09:00,2021-08-10 17:39:00,750,J
 UCI HEALTH - ORANGE,ED,2021-08-10 05:48:00,2021-08-10 07:48:00,121,borja,Whited,borja,
 UCI Health - Los Alamitos,ED,2021-08-10 06:21:00,2021-08-10 08:21:00,121,CHABOT,calder,martinez,
 Saddleback Memorial Medical Center,ED,2021-08-10 07:16:00,2021-08-10 09:16:00,121,"JoAnn, RN",Dr. Tom,Jeannine RN,Coding multiple patients
-UCI HEALTH - ORANGE,ED,2021-08-10 07:52:00,2021-08-10 09:52:00,121,Baeza,Lahham,Cabalo,
+UCI HEALTH - ORANGE,ED,2021-08-10 07:52:00,2021-08-10 09:52:00,121,Baeza,lahham,Cabalo,
 UCI Health - Los Alamitos,ED,2021-08-10 08:25:00,2021-08-10 08:36:00,12,CHABOT,Martinez,needham,
 Orange Coast Memorial Medical Center,ED,2021-08-10 08:34:00,2021-08-10 10:34:00,121,Tamara,ALEX,chou,
 ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2021-08-10 09:00:00,2021-08-10 09:01:00,2,Genise,Huynh,Ben,
-UCI HEALTH - ORANGE,ED,2021-08-10 10:06:00,2021-08-10 11:13:00,68,polinski,Lahham,Cabalo,
+UCI HEALTH - ORANGE,ED,2021-08-10 10:06:00,2021-08-10 11:13:00,68,polinski,lahham,Cabalo,
 Saddleback Memorial Medical Center,ED,2021-08-10 11:17:00,2021-08-10 13:17:00,121,KAREN,Becky,JL,
 Orange Coast Memorial Medical Center,ED,2021-08-10 11:20:00,2021-08-10 13:20:00,121,dd,DC,TT,
 UCI HEALTH - ORANGE,ED,2021-08-10 12:44:00,2021-08-10 13:05:00,22,monica,,Julia Afrasiabi,
@@ -15622,11 +15622,11 @@ Hoag Hospital Irvine,ED,2021-08-13 15:16:00,2021-08-13 17:16:00,121,Dr. Kundstad
 MISSION HOSPITAL MISSION VIEJO,ED,2021-08-13 16:11:00,2021-08-13 18:11:00,121,HILARY,admin,Jana,187 cedocs
 UCI Health - Fountain Valley,ED,2021-08-13 16:27:00,2021-08-13 18:27:00,121,CA,HM,fj,
 Orange Coast Memorial Medical Center,ED,2021-08-13 16:47:00,2021-08-13 18:47:00,121,erik rn,Tuan Nguyen MD,val rn,
-UCI HEALTH - ORANGE,ED,2021-08-13 17:00:00,2021-08-13 19:00:00,121,Huddleston,Lahham,LE,
+UCI HEALTH - ORANGE,ED,2021-08-13 17:00:00,2021-08-13 19:00:00,121,Huddleston,lahham,LE,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-08-13 18:14:00,2021-08-13 20:14:00,121,Hillary,Sue Jacobson,Jordan,
 UCI Health - Fountain Valley,ED,2021-08-13 18:30:00,2021-08-13 20:30:00,121,CA,HM,fj,
 Orange Coast Memorial Medical Center,ED,2021-08-13 18:51:00,2021-08-13 20:51:00,121,Jody RN,Dr Wong MD,val rn,4 ICU
-UCI HEALTH - ORANGE,ED,2021-08-13 19:03:00,2021-08-13 21:03:00,121,Huddleston,Lahham,LE,
+UCI HEALTH - ORANGE,ED,2021-08-13 19:03:00,2021-08-13 21:03:00,121,Huddleston,lahham,LE,
 HOAG HOSPITAL NEWPORT BEACH,ED,2021-08-13 20:14:00,2021-08-13 22:14:00,121,C CHILDRESS RN,E ALCOULOUMRE MD,S WILSON RN,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-08-13 20:17:00,2021-08-13 22:17:00,121,sue,john,Jordan,
 UCI Health - Fountain Valley,ED,2021-08-13 20:33:00,2021-08-13 22:33:00,121,STEVE,Debbie,Debbie,
@@ -15820,7 +15820,7 @@ Anaheim Regional Medical Center,ED,2021-08-18 05:29:00,2021-08-18 07:29:00,121,K
 Anaheim Regional Medical Center,ED,2021-08-18 07:33:00,2021-08-18 09:33:00,121,Edame,,Ndaneri,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-08-18 09:28:00,2021-08-18 11:28:00,121,REBECCA,rebecca ( nurse sup and aoc today,dodge,
 Anaheim Regional Medical Center,ED,2021-08-18 09:36:00,2021-08-18 11:36:00,121,EDame RN,,Ndaneri,
-UCI HEALTH - ORANGE,ED,2021-08-18 10:36:00,2021-08-18 12:36:00,121,Huddleston,Lahham,Polinski,
+UCI HEALTH - ORANGE,ED,2021-08-18 10:36:00,2021-08-18 12:36:00,121,Huddleston,lahham,Polinski,
 Saddleback Memorial Medical Center,ED,2021-08-18 11:01:00,2021-08-18 13:01:00,121,KAREN,Becky,LeBlanc,
 Anaheim Regional Medical Center,ED,2021-08-18 11:40:00,2021-08-18 13:40:00,121,changmd,AKERS RN,akers rn,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-08-18 11:40:00,2021-08-18 13:40:00,121,Christina Dodge,Stephanie Hardison,House Supervisor,
@@ -15849,7 +15849,7 @@ Hoag Hospital Irvine,ED,2021-08-19 12:45:00,2021-08-19 14:45:00,121,Dr. Pham,Rub
 Kaiser Anaheim,ED,2021-08-19 14:04:00,2021-08-19 16:04:00,121,LINDLEY,CAROLINE,jasmin,
 Orange Coast Memorial Medical Center,ED,2021-08-19 14:12:00,2021-08-19 16:12:00,121,Valerie Huffer,Tuan Nguyen,art aguilar,
 Hoag Hospital Irvine,ED,2021-08-19 15:00:00,2021-08-19 16:53:00,113,Dr. Dang,Rubylin Soliman RN house Sup,Omaid Ali Charge Nurse,
-UCI HEALTH - ORANGE,ED,2021-08-19 15:08:00,2021-08-19 17:08:00,121,mattis,Lahham,McGann,
+UCI HEALTH - ORANGE,ED,2021-08-19 15:08:00,2021-08-19 17:08:00,121,mattis,lahham,McGann,
 Kaiser Anaheim,ED,2021-08-19 16:09:00,2021-08-19 18:09:00,121,JEFF YU,CAROLINE GALE,Jayson Dungao,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-08-19 16:10:00,2021-08-19 18:10:00,121,REBECCA,HILARY,dodge,cedocs 160 no in pt beds
 Orange Coast Memorial Medical Center,ED,2021-08-19 16:16:00,2021-08-19 18:16:00,121,Tammie RN,Dr Nguyen MD,Val H RN,
@@ -16161,7 +16161,7 @@ HOAG HOSPITAL NEWPORT BEACH,ED,2021-08-25 14:24:00,2021-08-25 15:59:00,95,Chris 
 Anaheim Regional Medical Center,ED,2021-08-25 14:27:00,2021-08-25 16:27:00,120,PEREZ,AKERS RN,akers rn,
 Orange Coast Memorial Medical Center,ED,2021-08-25 14:47:00,2021-08-25 16:47:00,121,nguyen t,Frank,frank,
 ST. JUDE MEDICAL CENTER,ED,2021-08-25 15:34:00,2021-08-25 17:34:00,121,KAREN BARTOLONE,DR LAM,Tory Spencer,
-UCI HEALTH - ORANGE,ED,2021-08-25 16:01:00,2021-08-25 18:01:00,121,polinski,Lahham,765,
+UCI HEALTH - ORANGE,ED,2021-08-25 16:01:00,2021-08-25 18:01:00,121,polinski,lahham,765,
 UCI Health - Fountain Valley,ED,2021-08-25 16:37:00,2021-08-25 18:37:00,121,CJ Lee,Flaws,Flaws,
 Orange Coast Memorial Medical Center,ED,2021-08-25 16:53:00,2021-08-25 17:03:00,11,Dr. Oman,Frank RN,Brittany EMT,
 ST. JUDE MEDICAL CENTER,ED,2021-08-25 17:37:00,2021-08-25 19:37:00,121,tory P,KAREN B,BRYAN ROMAN,
@@ -16169,7 +16169,7 @@ West Anaheim Medical Center,Cardiac,2021-08-25 17:47:00,2021-08-25 18:43:00,56,L
 UCI HEALTH - ORANGE,ED,2021-08-25 18:04:00,2021-08-25 20:04:00,121,Baeza,Huddleston,Blanco,
 UCI Health - Fountain Valley,ED,2021-08-25 18:39:00,2021-08-25 20:39:00,121,df,,ks,
 ST. JUDE MEDICAL CENTER,ED,2021-08-25 19:52:00,2021-08-25 21:52:00,121,TORY,Karen,LORI,
-UCI HEALTH - ORANGE,ED,2021-08-25 20:09:00,2021-08-25 22:09:00,121,york,Lahham,ortega,
+UCI HEALTH - ORANGE,ED,2021-08-25 20:09:00,2021-08-25 22:09:00,121,york,lahham,ortega,
 UCI Health - Fountain Valley,ED,2021-08-25 20:43:00,2021-08-25 22:43:00,121,denise,marian,Debbie,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-08-25 21:52:00,2021-08-25 23:52:00,121,Thomas W,Chris S,Autumn K,"short staffed, low bed census"
 UCI HEALTH - ORANGE,ED,2021-08-25 22:12:00,2021-08-26 00:12:00,121,Lahham,Reismueller/York,ortega,
@@ -16542,7 +16542,7 @@ UCI HEALTH - ORANGE,ED,2021-09-07 15:34:00,2021-09-07 17:34:00,121,Cabalo,Spiegl
 Saddleback Memorial Medical Center,ED,2021-09-07 15:56:00,2021-09-07 17:56:00,121,Rbolling,Luke Schademan,Rbolling rn,
 HUNTINGTON BEACH HOSPITAL,ED,2021-09-07 17:02:00,2021-09-07 18:26:00,84,John,RICK,C.Alden RN,
 ST. JUDE MEDICAL CENTER,ED,2021-09-07 17:23:00,2021-09-07 19:23:00,121,DR KAHALE,KAREN BARTOLONE,Tory Spencer,
-UCI HEALTH - ORANGE,ED,2021-09-07 17:37:00,2021-09-07 19:37:00,121,Cabalo,Lahham,Patel,
+UCI HEALTH - ORANGE,ED,2021-09-07 17:37:00,2021-09-07 19:37:00,121,Cabalo,lahham,Patel,
 Saddleback Memorial Medical Center,ED,2021-09-07 18:03:00,2021-09-07 19:49:00,106,karen sharp,Jennifer Bedrosian,karen sharp,pediatric full arrest all resources utilized
 Anaheim Regional Medical Center,ED,2021-09-07 18:37:00,2021-09-07 20:37:00,121,Joe,,nick,
 ST. JUDE MEDICAL CENTER,ED,2021-09-07 19:25:00,2021-09-07 21:25:00,121,DR JAI HO,Tory Spencer,"EMILY ROBUFFO, RN",
@@ -16694,7 +16694,7 @@ West Anaheim Medical Center,ED,2021-09-13 07:09:00,2021-09-13 09:09:00,121,JASON
 West Anaheim Medical Center,ED,2021-09-13 09:12:00,2021-09-13 11:12:00,121,Barbara,JASON,Danika,
 Hoag Hospital Irvine,ED,2021-09-13 10:44:00,2021-09-13 12:44:00,121,"Dr. J Shen, lead ED MD","Rublyn Soliman RN, House Sup","Jaime Lombardo RN, ED charge nurse",
 West Anaheim Medical Center,ED,2021-09-13 11:15:00,2021-09-13 11:53:00,39,Barbara,JASON,Danika,
-UCI HEALTH - ORANGE,ED,2021-09-13 12:05:00,2021-09-13 14:05:00,121,Huddleston,Lahham,Polinski,
+UCI HEALTH - ORANGE,ED,2021-09-13 12:05:00,2021-09-13 14:05:00,121,Huddleston,lahham,Polinski,
 Hoag Hospital Irvine,ED,2021-09-13 12:55:00,2021-09-13 14:55:00,121,R. Soloman,Shen,lombardo,
 Orange Coast Memorial Medical Center,ED,2021-09-13 13:23:00,2021-09-13 15:23:00,121,Jonathan Pinedo,Dr. Yee,Kassandra,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-09-13 13:36:00,2021-09-13 15:36:00,121,Danielle,evelyn schlosses,dodge,"cedocs 196 intubating bed 2, pt in ed 1 sats dropping into 80's on 6l nc"
@@ -17000,11 +17000,11 @@ MISSION HOSPITAL MISSION VIEJO,ED,2021-09-28 21:03:00,2021-09-28 23:03:00,121,St
 UCI HEALTH - ORANGE,ED,2021-09-28 21:59:00,2021-09-28 23:59:00,121,borja,HERNDON,XAVIER,
 Orange Coast Memorial Medical Center,ED,2021-09-28 23:06:00,2021-09-28 23:53:00,48,oman,Borci CRN,Borci CRN,
 UCI Health - Fountain Valley,ED,2021-09-28 23:26:00,2021-09-29 01:26:00,121,Paulette CNO,Ann H.S.,Erika,
-UCI HEALTH - ORANGE,Trauma,2021-09-29 00:00:00,2021-09-29 01:06:00,66,Ocampo,Lahham,XAVIER,As per Dr. Lekhawa
-UCI HEALTH - ORANGE,ED,2021-09-29 00:01:00,2021-09-29 02:01:00,121,Ocampo,Lahham,XAVIER,
+UCI HEALTH - ORANGE,Trauma,2021-09-29 00:00:00,2021-09-29 01:06:00,66,Ocampo,lahham,XAVIER,As per Dr. Lekhawa
+UCI HEALTH - ORANGE,ED,2021-09-29 00:01:00,2021-09-29 02:01:00,121,Ocampo,lahham,XAVIER,
 Anaheim Regional Medical Center,ED,2021-09-29 00:12:00,2021-09-29 02:12:00,121,J.M,,L.H,
 UCI Health - Fountain Valley,ED,2021-09-29 01:54:00,2021-09-29 03:54:00,121,Paulette,ann,Erika,
-UCI HEALTH - ORANGE,ED,2021-09-29 02:03:00,2021-09-29 04:03:00,121,Borj,Lahham,XAVIER,
+UCI HEALTH - ORANGE,ED,2021-09-29 02:03:00,2021-09-29 04:03:00,121,Borj,lahham,XAVIER,
 UCI Health - Fountain Valley,ED,2021-09-29 03:57:00,2021-09-29 05:57:00,121,Paulette,ann,"erika,m",no icu no dou
 UCI HEALTH - ORANGE,ED,2021-09-29 04:07:00,2021-09-29 05:24:00,77,borja,baker,XAVIER,
 Hoag Hospital Irvine,ED,2021-09-29 14:26:00,2021-09-29 16:26:00,121,NBryant,AElrefaie,NBryant,
@@ -17363,8 +17363,8 @@ Foothill Regional Medical Center,ED,2021-10-20 19:31:00,2021-10-20 21:31:00,121,
 UCI Health - Fountain Valley,ED,2021-10-20 20:24:00,2021-10-20 22:24:00,121,denise,marion,Erika,
 UCI HEALTH - ORANGE,ED,2021-10-20 20:26:00,2021-10-20 22:26:00,121,york,Chandwani,Stepp,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-10-20 20:30:00,2021-10-20 22:30:00,121,/chris RN,Mary,C alayon,
-UCI Health - Fountain Valley,Cardiac,2021-10-20 20:30:00,2021-10-21 09:51:00,801,Yates,CJ LEe,Yates,No capacity
-UCI Health - Fountain Valley,Neuro,2021-10-20 20:30:00,2021-10-21 09:50:00,801,Yates,CJ LEe,Yates,
+UCI Health - Fountain Valley,Cardiac,2021-10-20 20:30:00,2021-10-21 09:51:00,801,Yates,CJ Lee,Yates,No capacity
+UCI Health - Fountain Valley,Neuro,2021-10-20 20:30:00,2021-10-21 09:50:00,801,Yates,CJ Lee,Yates,
 UCI Health - Fountain Valley,ED,2021-10-20 22:27:00,2021-10-21 00:27:00,121,CJ Lee,Marion Yates,ERIKA MORENO,
 UCI HEALTH - ORANGE,ED,2021-10-20 22:29:00,2021-10-21 00:29:00,121,Chandwani,York,Stepp,
 MISSION HOSPITAL MISSION VIEJO,ED,2021-10-20 22:34:00,2021-10-21 00:34:00,121,Mary RN,john hcc,C alayon,
@@ -17964,7 +17964,7 @@ UCI HEALTH - ORANGE,ED,2021-11-10 21:20:00,2021-11-10 22:03:00,44,Wray,Johnson,L
 MISSION HOSPITAL MISSION VIEJO,ED,2021-11-10 21:30:00,2021-11-10 22:18:00,48,Mary,john,Grace,"cedocs 117. Hoag irvine, Kaiser Irvine, OC Global, UCI down for diversion"
 ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2021-11-10 21:38:00,2021-11-10 23:38:00,121,Dr. Imam,Jen Robles House Supervisor,Jen Overholtzer Charge RN,"no change in status, please see ED diversion report"
 Kaiser Irvine,ED,2021-11-10 21:49:00,2021-11-10 23:49:00,121,Quyen Nguyen,Chris Saunders,JENNYFER OLIVA,
-UCI Health - Fountain Valley,ED,2021-11-10 21:50:00,2021-11-10 23:41:00,111,Yates,CJ LEe,Yates,
+UCI Health - Fountain Valley,ED,2021-11-10 21:50:00,2021-11-10 23:41:00,111,Yates,CJ Lee,Yates,
 St. Joseph Hospital,ED,2021-11-10 21:56:00,2021-11-10 23:56:00,121,"Dr, Lasala",Dr. Yao,Michael,"Multiple critical patients holding, a lot in the waiting room, and low staffing"
 UCI HEALTH - ORANGE,ED,2021-11-10 22:55:00,2021-11-11 00:55:00,121,Wray,Johnson,Luna,
 Hoag Hospital Irvine,ED,2021-11-10 23:28:00,2021-11-11 01:28:00,121,Dang,STACIE,maria,
@@ -20547,7 +20547,7 @@ St. Joseph Hospital,ED,2022-04-07 19:34:00,2022-04-07 21:34:00,121,JEN Q,DR.RUDO
 ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2022-04-07 20:29:00,2022-04-07 22:09:00,101,"Manny, RN",DR. NAJAND,"Vincent, RN",
 MISSION HOSPITAL MISSION VIEJO,ED,2022-04-07 20:55:00,2022-04-07 22:55:00,121,TERRI COVERT,john,Grace Ang,
 Garden Grove Hospital and Medical Center,ED,2022-04-07 20:58:00,2022-04-07 22:58:00,121,Dan Brothman,mario savric,Min Gu Han,
-UCI Health - Fountain Valley,ED,2022-04-07 21:23:00,2022-04-07 23:23:00,121,STEVE,CJ LEe,df,
+UCI Health - Fountain Valley,ED,2022-04-07 21:23:00,2022-04-07 23:23:00,121,STEVE,CJ Lee,df,
 UCI Health - Fountain Valley,Cardiac,2022-04-07 21:25:00,2022-04-08 05:35:00,490,cj,,df,
 UCI HEALTH - ORANGE,ED,2022-04-07 21:35:00,2022-04-07 23:02:00,88,Wray MD,Borja RN,Donald RN,
 St. Joseph Hospital,ED,2022-04-07 21:38:00,2022-04-07 22:33:00,56,DR.Rudolph,JEN Q,MACIEL,
@@ -23050,7 +23050,7 @@ Garden Grove Hospital and Medical Center,ED,2022-07-18 19:47:00,2022-07-18 21:47
 UCI Health - Fountain Valley,ED,2022-07-18 20:57:00,2022-07-18 22:57:00,121,Yates,Heitmeyer,Yates,
 ST. JUDE MEDICAL CENTER,ED,2022-07-18 21:09:00,2022-07-18 23:09:00,121,BARTOLONE,Spencer,ATTEW,
 UCI HEALTH - ORANGE,ED,2022-07-18 21:17:00,2022-07-18 23:17:00,121,SMART,Johnson,Luna,
-UCI Health - Fountain Valley,ED,2022-07-18 22:59:00,2022-07-19 00:47:00,109,Yates,CJ LEe,Yates,
+UCI Health - Fountain Valley,ED,2022-07-18 22:59:00,2022-07-19 00:47:00,109,Yates,CJ Lee,Yates,
 Foothill Regional Medical Center,ED,2022-07-18 23:12:00,2022-07-19 01:12:00,121,Mildred,Imelda,DENET,
 UCI HEALTH - ORANGE,ED,2022-07-18 23:21:00,2022-07-19 01:21:00,121,SMART,Johnson,Luna,
 Foothill Regional Medical Center,ED,2022-07-19 01:14:00,2022-07-19 02:34:00,81,Mildred,Imelda,DENET,1 more hour for total of 3 hours down
@@ -27494,8 +27494,8 @@ UCI Health - Los Alamitos,ED,2022-11-22 05:03:00,2022-11-22 07:03:00,120,Connie,
 UCI Health - Los Alamitos,Neuro,2022-11-22 05:03:00,2022-11-22 07:04:00,120,Connie,CAROLINE,jeanette,Caused by ED Diversion
 Orange Coast Memorial Medical Center,Cardiac,2022-11-22 05:37:00,2022-11-22 06:20:00,43,Jody,Dr Kha Nguyen,Dr Kha Nguyen,Caused by ED Diversion
 Orange Coast Memorial Medical Center,ED,2022-11-22 05:37:00,2022-11-22 06:20:00,43,Jody,Dr Kha Nguyen,Dr Kha Nguyen,
-UCI Health - Fountain Valley,Cardiac,2022-11-22 07:16:00,2022-11-22 14:04:00,407,scott,lisa,A Lewis,
-UCI Health - Fountain Valley,Neuro,2022-11-22 07:16:00,2022-11-22 14:03:00,408,scott,,A Lewis,
+UCI Health - Fountain Valley,Cardiac,2022-11-22 07:16:00,2022-11-22 14:04:00,407,scott,lisa,A LEwis,
+UCI Health - Fountain Valley,Neuro,2022-11-22 07:16:00,2022-11-22 14:03:00,408,scott,,A LEwis,
 Orange Coast Memorial Medical Center,Cardiac,2022-11-22 09:31:00,2022-11-22 11:31:00,120,Kha Nguyen,JDL,JDL,Caused by ED Diversion
 Orange Coast Memorial Medical Center,ED,2022-11-22 09:31:00,2022-11-22 11:31:00,120,Kha Nguyen,JDL,JDL,
 UCI HEALTH - ORANGE,Cardiac,2022-11-22 09:39:00,2022-11-22 11:40:00,120,RESIMULLER,Cabalo,Patel,Caused by ED Diversion
@@ -27532,9 +27532,9 @@ HOAG HOSPITAL NEWPORT BEACH,Neuro,2022-11-22 15:24:00,2022-11-22 17:24:00,120,"L
 Orange Coast Memorial Medical Center,Cardiac,2022-11-22 15:36:00,2022-11-22 17:37:00,121,Dr. Oman,Jeff Charge RN,Brittany EMT,Caused by ED Diversion
 Orange Coast Memorial Medical Center,ED,2022-11-22 15:36:00,2022-11-22 17:36:00,120,Dr. Oman,Jeff Charge RN,Brittany EMT,
 Garden Grove Hospital and Medical Center,ED,2022-11-22 15:50:00,2022-11-22 17:50:00,120,DAN BROTHMAN CEO,VERONICA RUIZ SUPERVISOR,FRANCIS CUA RN,
-UCI Health - Fountain Valley,Cardiac,2022-11-22 16:05:00,2022-11-22 18:05:00,120,Robbie Shappley,A lewis,A Lewis,Caused by ED Diversion
-UCI Health - Fountain Valley,ED,2022-11-22 16:05:00,2022-11-22 18:05:00,120,Robbie Shappley,A lewis,A Lewis,
-UCI Health - Fountain Valley,Neuro,2022-11-22 16:05:00,2022-11-22 18:05:00,120,Robbie Shappley,A lewis,A Lewis,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2022-11-22 16:05:00,2022-11-22 18:05:00,120,Robbie Shappley,A lewis,A LEwis,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2022-11-22 16:05:00,2022-11-22 18:05:00,120,Robbie Shappley,A lewis,A LEwis,
+UCI Health - Fountain Valley,Neuro,2022-11-22 16:05:00,2022-11-22 18:05:00,120,Robbie Shappley,A lewis,A LEwis,Caused by ED Diversion
 UCI HEALTH - ORANGE,Cardiac,2022-11-22 16:07:00,2022-11-22 18:07:00,120,Gassner,Cabalo,Patel,Caused by ED Diversion
 UCI HEALTH - ORANGE,ED,2022-11-22 16:07:00,2022-11-22 18:07:00,120,Gassner,Cabalo,Patel,
 UCI HEALTH - ORANGE,Neuro,2022-11-22 16:07:00,2022-11-22 18:07:00,120,Gassner,Cabalo,Patel,Caused by ED Diversion
@@ -122651,3 +122651,696 @@ Kaiser Anaheim,ED,2026-12-03 23:39:55,2026-12-04 01:39:55,120,KORI-ADA,,WCT,
 MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-03 23:46:52,2026-12-04 01:47:09,120,Alaine,tamaira,Abby,Caused by ED Diversion
 MISSION HOSPITAL MISSION VIEJO,ED,2026-12-03 23:46:52,2026-12-04 01:46:52,120,Alaine,tamaira,Abby,
 MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-03 23:46:52,2026-12-04 01:47:09,120,Alaine,tamaira,Abby,Caused by ED Diversion
+Garden Grove Hospital and Medical Center,ED,2026-12-04 00:05:11,2026-12-04 02:05:11,120,Mario CNO,CLAUDETTE HS,Min CN,CEDOCS 4
+West Anaheim Medical Center,Cardiac,2026-12-04 00:37:06,2026-12-04 02:37:10,120,Diana,RAZEL,jen,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 00:37:06,2026-12-04 02:37:06,120,Diana,RAZEL,jen,
+UCI Health - Los Alamitos,Cardiac,2026-12-04 00:37:40,2026-12-04 02:38:10,120,Stefano,ROWEN-HS,jeannette-CN,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-04 00:37:40,2026-12-04 02:37:40,120,Stefano,ROWEN-HS,jeannette-CN,
+UCI Health - Los Alamitos,Neuro,2026-12-04 00:37:40,2026-12-04 02:38:10,120,Stefano,ROWEN-HS,jeannette-CN,Caused by ED Diversion
+Saddleback Memorial Medical Center,Cardiac,2026-12-04 01:06:12,2026-12-04 01:53:29,47,JASON RN,,Natasha RN,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-04 01:06:12,2026-12-04 01:53:29,47,JASON RN,,Natasha RN,
+Saddleback Memorial Medical Center,Neuro,2026-12-04 01:06:12,2026-12-04 01:53:29,47,JASON RN,,Natasha RN,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-04 01:36:31,2026-12-04 03:36:31,120,Laura ER Manager,Charity HS,Jeremy ER Charge,
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-04 01:48:33,2026-12-04 03:49:10,121,Alaine,tamaira,Abby,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-04 01:48:33,2026-12-04 03:48:33,120,Alaine,tamaira,Abby,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-04 01:48:33,2026-12-04 03:49:10,121,Alaine,tamaira,Abby,Caused by ED Diversion
+UCI Health - Placentia-Linda,ED,2026-12-04 02:19:30,2026-12-04 04:19:30,120,kim nichols,Ken Burton,Ron Goble,
+Kaiser Irvine,ED,2026-12-04 02:21:09,2026-12-04 04:21:09,120,emily,chris,SELINA,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-04 02:38:00,2026-12-04 03:59:28,81,hansen,chris,yony,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-04 02:38:00,2026-12-04 03:59:28,81,hansen,chris,yony,
+UCI Health - Los Alamitos,Cardiac,2026-12-04 02:39:25,2026-12-04 04:29:46,110,Stefano,rowen,Jeannette,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-04 02:39:25,2026-12-04 04:29:46,110,Stefano,rowen,Jeannette,
+UCI Health - Los Alamitos,Neuro,2026-12-04 02:39:25,2026-12-04 04:29:46,110,Stefano,rowen,Jeannette,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-04 02:39:45,2026-12-04 04:40:10,120,Diana,RAZAL,jen,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 02:39:45,2026-12-04 04:39:45,120,Diana,RAZAL,jen,
+La Palma Intercommunity Hospital,ED,2026-12-04 03:31:14,2026-12-04 05:29:33,118,Leahanne,madonna,rollan,
+UCI Health - Fountain Valley,Cardiac,2026-12-04 04:02:47,2026-12-04 06:03:10,120,julie,Steve,Erika,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-04 04:02:47,2026-12-04 06:02:47,120,julie,Steve,Erika,
+UCI Health - Fountain Valley,Neuro,2026-12-04 04:02:47,2026-12-04 06:03:10,120,julie,Steve,Erika,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-04 04:42:00,2026-12-04 05:10:24,28,Diana,RAZAL,jen,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 04:42:00,2026-12-04 05:10:24,28,Diana,RAZAL,jen,
+Kaiser Anaheim,ED,2026-12-04 05:13:59,2026-12-04 07:13:59,120,STEPHANY,KATHLEEN,jasmin,
+West Anaheim Medical Center,Cardiac,2026-12-04 06:01:44,2026-12-04 08:02:11,120,Diana,RAZEL,BIANCA,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 06:01:44,2026-12-04 08:01:44,120,Diana,RAZEL,BIANCA,
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 06:35:03,2026-12-04 08:35:10,120,Nguyen,YJARES,Luna,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 06:35:03,2026-12-04 08:35:03,120,Nguyen,YJARES,Luna,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 06:35:03,2026-12-04 08:35:10,120,Nguyen,YJARES,Luna,Caused by ED Diversion
+UCI HEALTH - ORANGE,Trauma,2026-12-04 06:42:39,2026-12-04 08:34:18,112,Nguyen,YJARES,Luna,
+Kaiser Anaheim,ED,2026-12-04 07:19:48,2026-12-04 09:19:48,120,michelle,,"ANISSA, WCT",
+Orange Coast Memorial Medical Center,Cardiac,2026-12-04 07:46:56,2026-12-04 09:47:09,120,"Erik, RN",Dr. KT Nguyen,"Vivian, EMT",Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-04 07:46:56,2026-12-04 09:46:56,120,"Erik, RN",Dr. KT Nguyen,"Vivian, EMT",
+West Anaheim Medical Center,Cardiac,2026-12-04 08:02:43,2026-12-04 10:03:10,120,MS,jw,ks,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 08:02:43,2026-12-04 10:02:43,120,MS,jw,ks,
+Garden Grove Hospital and Medical Center,ED,2026-12-04 08:15:20,2026-12-04 10:15:20,120,MARIO SAVRIC CNO,AMY DELA CRUZ SUPERVISOR,FRANCIS CUA RN,4 OTHER HOSPUITALS ON ED DIVERSION
+St. Joseph Hospital,Neuro,2026-12-04 08:27:35,2026-12-04 10:43:10,136,DR GROMIS,safa rn,melissa,
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 08:36:49,2026-12-04 10:37:11,120,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 08:36:49,2026-12-04 10:36:49,120,Kate,Dr. Fox,PHILIP,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 08:36:49,2026-12-04 10:37:11,120,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+St. Joseph Hospital,Cardiac,2026-12-04 08:42:41,2026-12-04 10:43:10,120,DR GROMIS,safa,Melissa HUC,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-04 08:42:41,2026-12-04 10:42:41,120,DR GROMIS,safa,Melissa HUC,
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-04 09:24:24,2026-12-04 11:25:10,121,Dr Krieger,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-04 09:24:24,2026-12-04 11:24:24,120,Dr Krieger,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-04 09:24:24,2026-12-04 11:25:10,121,Dr Krieger,T SPENCER,B ROMAN,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-04 09:25:06,2026-12-04 11:25:06,120,michelle,"JUSTINE, RN","ANISSA, WCT",
+Orange Coast Memorial Medical Center,Cardiac,2026-12-04 09:52:20,2026-12-04 11:53:12,121,erik rn,Dr KT Nguyen,erik rn,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-04 09:52:20,2026-12-04 11:52:20,120,erik rn,Dr KT Nguyen,erik rn,
+UCI HEALTH - ORANGE,Trauma,2026-12-04 10:01:29,2026-12-04 11:07:05,66,fox,Haxby,Tran,"NO TRAUMA BAYS, ALL HALLS FULL. HOLDING 80 ADMITS"
+West Anaheim Medical Center,Cardiac,2026-12-04 10:03:33,2026-12-04 12:04:10,121,jw,MS,ks,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 10:03:33,2026-12-04 12:03:33,120,jw,MS,ks,
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 10:38:14,2026-12-04 12:39:10,121,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 10:38:14,2026-12-04 12:38:14,120,Kate,Dr. Fox,PHILIP,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 10:38:14,2026-12-04 12:39:10,121,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+St. Joseph Hospital,Cardiac,2026-12-04 10:44:17,2026-12-04 12:45:10,121,DR GROMIS,safa,Melissa HUC,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-04 10:44:17,2026-12-04 12:44:17,120,DR GROMIS,safa,Melissa HUC,
+St. Joseph Hospital,Neuro,2026-12-04 10:44:17,2026-12-04 12:45:10,121,DR GROMIS,safa,Melissa HUC,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-04 11:26:17,2026-12-04 13:27:10,121,ROMAN,Spencer,MARSHALL,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-04 11:26:17,2026-12-04 13:26:17,120,ROMAN,Spencer,MARSHALL,0
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-04 11:26:17,2026-12-04 13:27:10,121,ROMAN,Spencer,MARSHALL,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-04 11:27:14,2026-12-04 13:27:14,120,JASON,JUSTINE,Eric,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-04 11:55:12,2026-12-04 13:56:09,121,MD Tuan Nguyen,RN Eric,EDT Chris,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-04 11:55:12,2026-12-04 13:55:12,120,MD Tuan Nguyen,RN Eric,EDT Chris,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Trauma,2026-12-04 11:56:32,2026-12-04 13:25:43,89,Dr. Lee,JR RN,Javier RN,
+Garden Grove Hospital and Medical Center,ED,2026-12-04 12:00:42,2026-12-04 14:00:42,120,MARIO SAVRIC  CNO,AMY DELA CRUZ SUPERVISOR,FRANCIS CUA RN,6 OTHER ED ON HOSPITALS DIVERSION
+West Anaheim Medical Center,Cardiac,2026-12-04 12:04:44,2026-12-04 14:05:10,120,jw,MS,ks,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 12:04:44,2026-12-04 14:04:44,120,jw,MS,ks,
+La Palma Intercommunity Hospital,ED,2026-12-04 12:15:57,2026-12-04 14:15:57,120,Kruti,leahanne,FB,
+UCI HEALTH - ORANGE,Trauma,2026-12-04 12:19:50,2026-12-04 13:31:23,72,Dr. Fox,Kate,PHILIP,
+UCI Health - Placentia-Linda,ED,2026-12-04 12:25:29,2026-12-04 14:25:29,120,Carolyn Krahl,Ken Burton,Chrisa Enloe,
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 12:39:53,2026-12-04 14:40:10,120,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 12:39:53,2026-12-04 14:39:53,120,Kate,Dr. Fox,PHILIP,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 12:39:53,2026-12-04 14:40:10,120,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+Saddleback Memorial Medical Center,Cardiac,2026-12-04 12:44:13,2026-12-04 14:14:26,90,J.Snow,j bedrosian,jenny,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-04 12:44:13,2026-12-04 14:14:26,90,J.Snow,j bedrosian,jenny,
+Saddleback Memorial Medical Center,Neuro,2026-12-04 12:44:13,2026-12-04 14:14:26,90,J.Snow,j bedrosian,jenny,Caused by ED Diversion
+St. Joseph Hospital,Cardiac,2026-12-04 12:47:57,2026-12-04 14:48:10,120,DG,SB,ls,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-04 12:47:57,2026-12-04 14:47:57,120,DG,SB,ls,
+St. Joseph Hospital,Neuro,2026-12-04 12:47:57,2026-12-04 14:48:10,120,DG,SB,ls,Caused by ED Diversion
+Anaheim Regional Medical Center,Cardiac,2026-12-04 13:08:40,2026-12-04 15:09:10,120,VP,,ES,Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-04 13:08:40,2026-12-04 15:08:40,120,VP,,ES,
+Hoag Hospital Irvine,Cardiac,2026-12-04 13:19:56,2026-12-04 14:40:40,81,Janelle G,DR Green,Fred Hernandez CN,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-04 13:19:56,2026-12-04 14:40:40,81,Janelle G,DR Green,Fred Hernandez CN,
+UCI Health - Fountain Valley,Cardiac,2026-12-04 13:21:31,2026-12-04 15:22:11,121,DR. ANDERSON,julie/angela h.s.,erica,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-04 13:21:31,2026-12-04 15:21:31,120,DR. ANDERSON,julie/angela h.s.,erica,
+UCI Health - Fountain Valley,Neuro,2026-12-04 13:21:31,2026-12-04 15:22:11,121,DR. ANDERSON,julie/angela h.s.,erica,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-04 13:28:13,2026-12-04 15:29:10,121,DR LAM,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-04 13:28:13,2026-12-04 15:28:13,120,DR LAM,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-04 13:28:13,2026-12-04 15:29:10,121,DR LAM,T SPENCER,B ROMAN,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-04 13:30:28,2026-12-04 15:30:28,120,michelle,"JUSTINE, RN","ANISSA,WCT",
+Orange Coast Memorial Medical Center,Cardiac,2026-12-04 13:58:21,2026-12-04 15:50:20,112,md nguyen,RN Eric,chris,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-04 13:58:21,2026-12-04 15:50:20,112,md nguyen,RN Eric,chris,
+Garden Grove Hospital and Medical Center,ED,2026-12-04 14:02:25,2026-12-04 16:02:25,120,agustus ynares,Amy De La Cruz,Kenneth Apiado,
+UCI Health - Los Alamitos,Cardiac,2026-12-04 14:05:33,2026-12-04 16:06:10,121,Stefano,PAM,tach,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-04 14:05:33,2026-12-04 16:05:33,120,Stefano,PAM,tach,
+UCI Health - Los Alamitos,Neuro,2026-12-04 14:05:33,2026-12-04 16:06:10,121,Stefano,PAM,tach,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-04 14:06:13,2026-12-04 16:07:12,121,Jennifer,MERNA,Ashley,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 14:06:13,2026-12-04 16:06:13,120,Jennifer,MERNA,Ashley,
+Anaheim Global Medical Center,ED,2026-12-04 14:15:44,2026-12-04 16:15:44,120,Bonita Veal,Romina Baclay,Benito Ortega,
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-04 14:24:22,2026-12-04 15:24:17,60,Alaine,DANIELLE,averee,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-04 14:24:22,2026-12-04 15:24:17,60,Alaine,DANIELLE,averee,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-04 14:24:22,2026-12-04 15:24:17,60,Alaine,DANIELLE,averee,Caused by ED Diversion
+UCI Health - Placentia-Linda,ED,2026-12-04 14:27:02,2026-12-04 16:27:02,120,Ken Burton,Chrisa Enloe,Alison Amalfitano,
+La Palma Intercommunity Hospital,ED,2026-12-04 14:31:25,2026-12-04 16:31:25,120,Leahanne,Krutti,RoseAnn,
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 14:47:08,2026-12-04 15:58:27,71,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 14:47:08,2026-12-04 15:58:27,71,Kate,Dr. Fox,PHILIP,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 14:47:08,2026-12-04 15:58:27,71,Kate,Dr. Fox,PHILIP,Caused by ED Diversion
+St. Joseph Hospital,Cardiac,2026-12-04 14:50:00,2026-12-04 16:50:10,120,dr starr,safa,Melissa HUC,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-04 14:50:00,2026-12-04 16:50:00,120,dr starr,safa,Melissa HUC,
+St. Joseph Hospital,Neuro,2026-12-04 14:50:00,2026-12-04 16:50:10,120,dr starr,safa,Melissa HUC,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-04 15:12:37,2026-12-04 17:13:11,121,Dr Viray,Carl RN House Supervisor,Javier RN Charge,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-04 15:12:37,2026-12-04 17:12:37,120,Dr Viray,Carl RN House Supervisor,Javier RN Charge,
+Kaiser Irvine,ED,2026-12-04 15:16:28,2026-12-04 17:16:28,120,JEFFERY B.,MEGAN C.,BRENDA B.,
+Saddleback Memorial Medical Center,Cardiac,2026-12-04 15:22:54,2026-12-04 17:23:10,120,J. Snow,j bedrosian,jenny,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-04 15:22:54,2026-12-04 17:22:54,120,J. Snow,j bedrosian,jenny,
+Saddleback Memorial Medical Center,Neuro,2026-12-04 15:22:54,2026-12-04 17:23:10,120,J. Snow,j bedrosian,jenny,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-04 15:24:51,2026-12-04 17:25:11,120,DR. ANDERSON,teri/angela h.s.,erica,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-04 15:24:51,2026-12-04 17:24:51,120,DR. ANDERSON,teri/angela h.s.,erica,
+UCI Health - Fountain Valley,Neuro,2026-12-04 15:24:51,2026-12-04 17:25:11,120,DR. ANDERSON,teri/angela h.s.,erica,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-04 15:30:32,2026-12-04 17:31:10,121,ROMAN,Spencer,MARSHALL,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-04 15:30:32,2026-12-04 17:30:32,120,ROMAN,Spencer,MARSHALL,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-04 15:30:32,2026-12-04 17:31:10,121,ROMAN,Spencer,MARSHALL,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-04 15:32:25,2026-12-04 17:32:25,120,JASON,JUSTINE,ROSIE,
+Hoag Hospital Irvine,Cardiac,2026-12-04 15:57:23,2026-12-04 17:57:38,120,J. griggs,R. Soliman- House Sup,F. Hernandez- CN,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-04 15:57:23,2026-12-04 17:57:37,120,J. griggs,R. Soliman- House Sup,F. Hernandez- CN,
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 16:02:19,2026-12-04 17:18:54,77,Kate,greg,PHILIP,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 16:02:19,2026-12-04 17:18:54,77,Kate,greg,PHILIP,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 16:02:19,2026-12-04 17:18:54,77,Kate,greg,PHILIP,Caused by ED Diversion
+UCI Health - Los Alamitos,Cardiac,2026-12-04 16:07:43,2026-12-04 17:21:08,73,Stefano,PAM,tach,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-04 16:07:43,2026-12-04 17:21:08,73,Stefano,PAM,tach,
+UCI Health - Los Alamitos,Neuro,2026-12-04 16:07:43,2026-12-04 17:21:08,73,Stefano,PAM,tach,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-04 16:07:49,2026-12-04 18:08:10,120,Jennifer,,Ashley,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 16:07:49,2026-12-04 18:07:49,120,Jennifer,,Ashley,
+Garden Grove Hospital and Medical Center,ED,2026-12-04 16:10:33,2026-12-04 18:10:33,120,MARIO SAVRIC  CNO,AMY DELA CRUZ SUPERVISOR,FRANCIS CUA RN,14 OTHER HOSPITALS ON ED DIVERSION
+UCI Health - Placentia-Linda,ED,2026-12-04 16:27:46,2026-12-04 18:27:46,120,Ken Burton,Chrisa Enloe,Alison Amalfitano,
+La Palma Intercommunity Hospital,ED,2026-12-04 16:33:16,2026-12-04 18:33:16,120,Leahanne,Krutti,RoseAnn,
+St. Joseph Hospital,Cardiac,2026-12-04 16:51:51,2026-12-04 17:40:11,48,DR YAO,RN SAFA,SEC.EDWIN,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-04 16:51:51,2026-12-04 17:40:11,48,DR YAO,RN SAFA,SEC.EDWIN,
+St. Joseph Hospital,Neuro,2026-12-04 16:51:51,2026-12-04 17:40:11,48,DR YAO,RN SAFA,SEC.EDWIN,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-04 17:14:10,2026-12-04 19:15:10,121,Dr Viray,Carl RN House Supervisor,Javier RN Charge,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-04 17:14:10,2026-12-04 19:14:10,120,Dr Viray,Carl RN House Supervisor,Javier RN Charge,
+Chapman Global Medical Center,ED,2026-12-04 17:21:09,2026-12-04 20:12:58,172,Mayra,teresa burton,s harrison,
+Kaiser Irvine,ED,2026-12-04 17:21:29,2026-12-04 19:21:29,120,JEFFREY BURKHOLDER,MEGAN COLLETTE,Brenda Beltran,
+Foothill Regional Medical Center,ED,2026-12-04 17:24:38,2026-12-04 19:24:38,120,KWAN,ARACELY,AVINA,
+Kaiser Anaheim,ED,2026-12-04 17:34:42,2026-12-04 19:34:42,120,JASON,JUSTINE,ROSIE,
+Garden Grove Hospital and Medical Center,ED,2026-12-04 18:17:31,2026-12-04 20:17:31,120,"Mario Savric, CNO","Claudette J Devereaux, House Supervisor","Min Gu Han, RN",7 EDs closed
+Anaheim Regional Medical Center,Cardiac,2026-12-04 18:18:22,2026-12-04 20:19:10,121,"Elizabeth, CNO",,"KEKOA, CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-04 18:18:22,2026-12-04 20:18:22,120,"Elizabeth, CNO",,"KEKOA, CSM",
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-04 18:37:01,2026-12-04 20:37:10,120,DR LAM,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-04 18:37:01,2026-12-04 20:37:01,120,DR LAM,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-04 18:37:01,2026-12-04 20:37:10,120,DR LAM,T SPENCER,B ROMAN,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-04 18:42:38,2026-12-04 20:42:38,120,Leahanne,Krutti,RoseAnn,
+UCI Health - Placentia-Linda,ED,2026-12-04 19:04:22,2026-12-04 21:04:22,120,ken,carloyn,Hannah,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-04 19:16:21,2026-12-04 21:17:11,121,Cindy,,Kim,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-04 19:16:36,2026-12-04 21:16:36,120,Cindy,,Kim,
+Kaiser Anaheim,ED,2026-12-04 19:38:45,2026-12-04 21:38:45,120,KORI,CARMI,jasmin,
+West Anaheim Medical Center,Cardiac,2026-12-04 19:45:27,2026-12-04 20:30:45,45,fernando,RAZEL,Ashley,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-04 19:45:27,2026-12-04 20:30:45,45,fernando,RAZEL,Ashley,
+UCI Health - Los Alamitos,Cardiac,2026-12-04 20:13:27,2026-12-04 21:07:35,54,Stefano,DANIELLE,precious,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-04 20:13:27,2026-12-04 21:07:35,54,Stefano,DANIELLE,precious,
+UCI Health - Los Alamitos,Neuro,2026-12-04 20:13:27,2026-12-04 21:07:35,54,Stefano,DANIELLE,precious,Caused by ED Diversion
+Anaheim Regional Medical Center,Cardiac,2026-12-04 20:20:25,2026-12-04 22:21:10,121,"Elizabeth, CNO",,"Kekoa,CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-04 20:20:25,2026-12-04 22:20:25,120,"Elizabeth, CNO",,"Kekoa,CSM",
+Garden Grove Hospital and Medical Center,ED,2026-12-04 20:20:51,2026-12-04 22:20:51,120,Mario CNO,CLAUDETTE HS,Min CN,CEDOCS 6
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 20:34:30,2026-12-04 22:35:10,121,Algaze,YJARES,Luna,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 20:34:30,2026-12-04 22:34:30,120,Algaze,YJARES,Luna,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 20:34:30,2026-12-04 22:35:10,121,Algaze,YJARES,Luna,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-04 20:38:13,2026-12-04 21:12:41,34,mADRIGAL,SONG,MARSHALL,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-04 20:38:13,2026-12-04 21:12:41,34,mADRIGAL,SONG,MARSHALL,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-04 20:38:13,2026-12-04 21:12:41,34,mADRIGAL,SONG,MARSHALL,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-04 21:18:20,2026-12-04 22:49:27,91,Cindy,,Kim,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-04 21:18:20,2026-12-04 22:49:27,91,Cindy,,Kim,
+UCI Health - Placentia-Linda,ED,2026-12-04 21:28:06,2026-12-04 23:28:06,120,ken b,joy e,carolyn c,
+Kaiser Anaheim,ED,2026-12-04 21:43:21,2026-12-04 23:43:21,120,KORI,CARMI,jasmin,
+Garden Grove Hospital and Medical Center,ED,2026-12-04 22:21:38,2026-12-05 00:21:38,120,Mario CNO,CLAUDETTE HS,Min CN,CEDOCS 5
+Anaheim Regional Medical Center,Cardiac,2026-12-04 22:23:57,2026-12-05 00:24:11,120,"Elizabeth A., CNO",,"KEKOA, CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-04 22:23:57,2026-12-05 00:23:57,120,"Elizabeth A., CNO",,"KEKOA, CSM",
+UCI HEALTH - ORANGE,Cardiac,2026-12-04 22:37:15,2026-12-04 23:04:47,28,Algaze,YJARES,Luna,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-04 22:37:15,2026-12-04 23:04:46,28,Algaze,YJARES,Luna,
+UCI HEALTH - ORANGE,Neuro,2026-12-04 22:37:15,2026-12-04 23:04:46,28,Algaze,YJARES,Luna,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-04 23:46:47,2026-12-05 01:46:47,120,KORI-ADA,,WCT,
+Garden Grove Hospital and Medical Center,ED,2026-12-05 00:23:04,2026-12-05 02:23:04,120,Mario CNO,CLAUDETTE HS,Min CN,CEDOCS 5
+Anaheim Regional Medical Center,Cardiac,2026-12-05 00:24:42,2026-12-05 02:25:10,120,Elizabeth A. CNO,,"KEKOA, CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-05 00:24:42,2026-12-05 02:24:42,120,Elizabeth A. CNO,,"KEKOA, CSM",
+Kaiser Anaheim,ED,2026-12-05 01:49:50,2026-12-05 03:49:50,120,KORI,CARMI,jasmin,
+UCI Health - Irvine,ED,2026-12-05 01:59:16,2026-12-05 02:26:45,27,york,Glascock,Yniguez,
+Foothill Regional Medical Center,ED,2026-12-05 02:51:27,2026-12-05 04:51:27,120,Jiao,Erick,Maynard,
+UCI Health - Los Alamitos,Cardiac,2026-12-05 03:55:15,2026-12-05 05:56:10,121,Stefano,DANIELLE,precious,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-05 03:55:15,2026-12-05 05:55:15,120,Stefano,DANIELLE,precious,
+UCI Health - Los Alamitos,Neuro,2026-12-05 03:55:15,2026-12-05 05:56:10,121,Stefano,DANIELLE,precious,Caused by ED Diversion
+UCI Health - Los Alamitos,Cardiac,2026-12-05 07:02:33,2026-12-05 09:03:11,121,mike,Daniel,STEPANO,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-05 07:02:33,2026-12-05 09:02:33,120,mike,Daniel,STEPANO,
+UCI Health - Los Alamitos,Neuro,2026-12-05 07:02:33,2026-12-05 09:03:11,121,mike,Daniel,STEPANO,Caused by ED Diversion
+Foothill Regional Medical Center,ED,2026-12-05 07:09:25,2026-12-05 09:09:25,120,LIN,Erick,Maynard,
+La Palma Intercommunity Hospital,ED,2026-12-05 07:34:23,2026-12-05 09:34:23,120,leahnne,MAPRIPEN,Karina,
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 08:36:41,2026-12-05 10:37:10,120,truong,Chandwani,LE,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-05 08:36:41,2026-12-05 10:36:41,120,truong,Chandwani,LE,
+UCI HEALTH - ORANGE,Neuro,2026-12-05 08:36:41,2026-12-05 10:37:10,120,truong,Chandwani,LE,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-05 10:31:10,2026-12-05 12:31:11,120,Dr Krieger,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-05 10:31:10,2026-12-05 12:31:10,120,Dr Krieger,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-05 10:31:10,2026-12-05 12:31:11,120,Dr Krieger,T SPENCER,B ROMAN,Caused by ED Diversion
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 10:38:45,2026-12-05 12:39:10,120,truong,Chandwani,LE,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-05 10:38:45,2026-12-05 12:38:45,120,truong,Chandwani,LE,
+UCI HEALTH - ORANGE,Neuro,2026-12-05 10:38:45,2026-12-05 12:39:10,120,truong,Chandwani,LE,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-05 10:54:06,2026-12-05 12:54:06,120,leahnne,maripen,Karina,
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-05 12:34:06,2026-12-05 14:34:10,120,Dr Krieger,Bryan R,Jen S,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-05 12:34:06,2026-12-05 14:34:06,120,Dr Krieger,Bryan R,Jen S,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-05 12:34:06,2026-12-05 14:34:10,120,Dr Krieger,Bryan R,Jen S,Caused by ED Diversion
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 12:39:50,2026-12-05 14:40:10,120,truong,Chandwani,LE,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-05 12:39:50,2026-12-05 14:39:50,120,truong,Chandwani,LE,
+UCI HEALTH - ORANGE,Neuro,2026-12-05 12:39:50,2026-12-05 14:40:10,120,truong,Chandwani,LE,Caused by ED Diversion
+UCI Health - Los Alamitos,Cardiac,2026-12-05 13:13:12,2026-12-05 15:14:10,121,stepano,MIKE,DANEILA,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-05 13:13:12,2026-12-05 15:13:12,120,stepano,MIKE,DANEILA,
+UCI Health - Los Alamitos,Neuro,2026-12-05 13:13:12,2026-12-05 15:14:10,121,stepano,MIKE,DANEILA,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-05 13:17:45,2026-12-05 15:17:45,120,leahnne,maripen,Karina,
+UCI HEALTH - ORANGE,Trauma,2026-12-05 13:30:56,2026-12-05 14:55:55,85,truong,Chandwani,TRUONG,
+Kaiser Anaheim,ED,2026-12-05 14:28:29,2026-12-05 16:28:29,120,STEPHANIE,JUSTINE,Eric,
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-05 14:35:51,2026-12-05 16:36:10,120,Dr Krieger,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-05 14:35:51,2026-12-05 16:35:51,120,Dr Krieger,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-05 14:35:51,2026-12-05 16:36:10,120,Dr Krieger,T SPENCER,B ROMAN,Caused by ED Diversion
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 14:42:38,2026-12-05 16:43:10,121,Wray,Truong,ADAO,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-05 14:42:38,2026-12-05 16:42:38,120,Wray,Truong,ADAO,
+UCI HEALTH - ORANGE,Neuro,2026-12-05 14:42:38,2026-12-05 16:43:10,121,Wray,Truong,ADAO,Caused by ED Diversion
+Hoag Hospital Irvine,Cardiac,2026-12-05 14:44:13,2026-12-05 15:23:22,39,Janelle G,Dr Dang,Fred Hernandez CN,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-05 14:44:13,2026-12-05 15:23:22,39,Janelle G,Dr Dang,Fred Hernandez CN,
+UCI Health - Los Alamitos,Cardiac,2026-12-05 15:15:55,2026-12-05 17:16:10,120,mike,STEPHANO,daniel,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-05 15:15:55,2026-12-05 17:15:55,120,mike,STEPHANO,daniel,
+UCI Health - Los Alamitos,Neuro,2026-12-05 15:15:55,2026-12-05 17:16:10,120,mike,STEPHANO,daniel,Caused by ED Diversion
+Garden Grove Hospital and Medical Center,ED,2026-12-05 15:21:06,2026-12-05 17:21:06,120,mario,titus,Vicky,
+UCI Health - Placentia-Linda,ED,2026-12-05 15:38:10,2026-12-05 17:38:10,120,Ken Burton,Chase Lancaster,Alison Amalfitano,
+St. Joseph Hospital,ED,2026-12-05 15:56:53,2026-12-05 17:56:53,120,DR. Mittal,charge rn candace,MACIEL,
+St. Joseph Hospital,Cardiac,2026-12-05 15:56:54,2026-12-05 17:57:10,120,DR. Mittal,charge rn candace,MACIEL,Caused by ED Diversion
+St. Joseph Hospital,Neuro,2026-12-05 15:56:54,2026-12-05 17:57:10,120,DR. Mittal,charge rn candace,MACIEL,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-05 16:02:50,2026-12-05 18:03:10,120,Teri,lisa,sarah,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-05 16:02:50,2026-12-05 18:02:50,120,Teri,lisa,sarah,
+UCI Health - Fountain Valley,Neuro,2026-12-05 16:02:50,2026-12-05 18:03:10,120,Teri,lisa,sarah,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-05 16:31:03,2026-12-05 18:31:03,120,STEPHANIE,JUSTINE,Eric,
+UCI HEALTH - ORANGE,ED,2026-12-05 16:44:02,2026-12-05 18:44:02,120,truong,Algaze,LE,
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 16:44:03,2026-12-05 18:44:10,120,truong,Algaze,LE,Caused by ED Diversion
+UCI HEALTH - ORANGE,Neuro,2026-12-05 16:44:03,2026-12-05 18:44:10,120,truong,Algaze,LE,Caused by ED Diversion
+Hoag Hospital Irvine,Cardiac,2026-12-05 16:44:08,2026-12-05 16:59:55,16,Janelle G,Dr Dang,Fred Hernandez CN,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-05 16:44:08,2026-12-05 16:59:55,16,Janelle G,Dr Dang,Fred Hernandez CN,
+Garden Grove Hospital and Medical Center,ED,2026-12-05 17:25:05,2026-12-05 19:25:05,120,mario,titus,Vicky,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-05 17:26:56,2026-12-05 19:27:09,120,tn,tt,JB,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-05 17:26:56,2026-12-05 19:26:56,120,tn,tt,JB,
+UCI Health - Placentia-Linda,ED,2026-12-05 17:39:47,2026-12-05 19:39:47,120,Ken Burton,Chase Lancaster,Alison Amalfitano,
+La Palma Intercommunity Hospital,ED,2026-12-05 17:42:54,2026-12-05 19:42:54,120,leahnne,maripen,Karina,
+St. Joseph Hospital,Cardiac,2026-12-05 17:58:08,2026-12-05 19:58:10,120,Dr. shniter,charge candace,MACIEL,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-05 17:58:08,2026-12-05 19:58:08,120,Dr. shniter,charge candace,MACIEL,
+St. Joseph Hospital,Neuro,2026-12-05 17:58:08,2026-12-05 19:58:10,120,Dr. shniter,charge candace,MACIEL,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-05 18:05:00,2026-12-05 20:05:09,120,Teri,lisa,sarah,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-05 18:05:00,2026-12-05 20:05:00,120,Teri,lisa,sarah,
+UCI Health - Fountain Valley,Neuro,2026-12-05 18:05:00,2026-12-05 20:05:09,120,Teri,lisa,sarah,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-05 18:07:13,2026-12-05 20:08:11,121,Dr Viray,Lizzy RN House Supervisor,Javier RN Charge,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-05 18:07:13,2026-12-05 20:07:13,120,Dr Viray,Lizzy RN House Supervisor,Javier RN Charge,
+Kaiser Anaheim,ED,2026-12-05 18:34:30,2026-12-05 20:34:30,120,STEPHANIE,JUSTINE,Eric,
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 18:44:52,2026-12-05 20:45:10,120,truong,MAURICIO,LE,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-05 18:44:52,2026-12-05 20:44:52,120,truong,MAURICIO,LE,
+UCI HEALTH - ORANGE,Neuro,2026-12-05 18:44:52,2026-12-05 20:45:10,120,truong,MAURICIO,LE,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-05 19:28:13,2026-12-05 21:29:11,121,"Chris, RN",Dr. Wong,"Vivian, EMT",Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-05 19:28:13,2026-12-05 21:28:13,120,"Chris, RN",Dr. Wong,"Vivian, EMT",
+West Anaheim Medical Center,Cardiac,2026-12-05 19:33:00,2026-12-05 21:33:10,120,"RAZEL, CHARGE",Dr. Birnbaum,"KATHERINE, EMT",Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-05 19:33:00,2026-12-05 21:33:00,120,"RAZEL, CHARGE",Dr. Birnbaum,"KATHERINE, EMT",
+UCI Health - Placentia-Linda,ED,2026-12-05 19:41:38,2026-12-05 21:41:38,120,ken,Paula,Hannah,
+UCI Health - Los Alamitos,Cardiac,2026-12-05 19:42:14,2026-12-05 21:43:11,121,Stefano,ROWEN-HS,JULIUS-CN,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-05 19:42:14,2026-12-05 21:42:14,120,Stefano,ROWEN-HS,JULIUS-CN,
+UCI Health - Los Alamitos,Neuro,2026-12-05 19:42:14,2026-12-05 21:43:11,121,Stefano,ROWEN-HS,JULIUS-CN,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-05 19:52:00,2026-12-05 21:52:00,120,Leahanne,Annabelle,GINA,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-05 20:08:57,2026-12-05 22:09:10,120,Dr Viray,Cindy RN,Cindy RN,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-05 20:08:57,2026-12-05 22:08:57,120,Dr Viray,Cindy RN,Cindy RN,
+UCI Health - Fountain Valley,Cardiac,2026-12-05 20:27:58,2026-12-05 22:28:10,120,"Julie, AOD/  Dr korber","Steve, RN","winnie, RN",Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-05 20:27:58,2026-12-05 22:27:58,120,"Julie, AOD/  Dr korber","Steve, RN","winnie, RN",high number of critical care patient in the ED.  Limited inhouse beds for critical care patients
+UCI Health - Fountain Valley,Neuro,2026-12-05 20:27:58,2026-12-05 22:28:10,120,"Julie, AOD/  Dr korber","Steve, RN","winnie, RN",Caused by ED Diversion
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 20:47:56,2026-12-05 22:48:10,120,YANG,ortega,Smart,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-05 20:47:56,2026-12-05 22:47:56,120,YANG,ortega,Smart,
+UCI HEALTH - ORANGE,Neuro,2026-12-05 20:47:56,2026-12-05 22:48:10,120,YANG,ortega,Smart,Caused by ED Diversion
+Anaheim Regional Medical Center,Cardiac,2026-12-05 20:49:37,2026-12-05 20:49:44,0,"Elizabeth, CNO",,"KEKOA, CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-05 20:49:37,2026-12-05 20:49:44,0,"Elizabeth, CNO",,"KEKOA, CSM",CEDOC 5
+St. Joseph Hospital,Cardiac,2026-12-05 20:50:35,2026-12-05 22:51:09,121,DR. ANDERSON,Meann-RN,Rachel N,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-05 20:50:35,2026-12-05 22:50:35,120,DR. ANDERSON,Meann-RN,Rachel N,
+St. Joseph Hospital,Neuro,2026-12-05 20:50:35,2026-12-05 22:51:09,121,DR. ANDERSON,Meann-RN,Rachel N,Caused by ED Diversion
+Anaheim Regional Medical Center,Cardiac,2026-12-05 21:32:19,2026-12-05 23:18:13,106,"Elizabeth, CNO",,"KEKOA, CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-05 21:32:19,2026-12-05 23:18:13,106,"Elizabeth, CNO",,"KEKOA, CSM",CEDOC 5
+West Anaheim Medical Center,Cardiac,2026-12-05 21:35:01,2026-12-06 00:14:04,159,"RAZEL, CHARGE",DR BIRNBUM,"KATHERINE, EMT",
+UCI Health - Placentia-Linda,ED,2026-12-05 21:43:43,2026-12-05 23:43:43,120,ken,joy,Hannah,
+UCI HEALTH - ORANGE,Trauma,2026-12-05 21:51:40,2026-12-05 22:59:16,68,ortega,HARMON,yang,
+La Palma Intercommunity Hospital,ED,2026-12-05 22:16:15,2026-12-06 00:16:15,120,Leahanne,Annabelle,GINA,
+UCI Health - Fountain Valley,Cardiac,2026-12-05 22:29:50,2026-12-06 00:30:10,120,Julie RN/Pelayo,Steve RN,Winnie RN,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-05 22:29:50,2026-12-06 00:29:50,120,Julie RN/Pelayo,Steve RN,Winnie RN,too many high acuity pts in ED due to limited beds
+UCI Health - Fountain Valley,Neuro,2026-12-05 22:29:50,2026-12-06 00:30:10,120,Julie RN/Pelayo,Steve RN,Winnie RN,Caused by ED Diversion
+UCI HEALTH - ORANGE,Cardiac,2026-12-05 22:48:34,2026-12-06 00:24:24,96,SMART,ortega,yang,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-05 22:48:34,2026-12-06 00:24:24,96,SMART,ortega,yang,
+UCI HEALTH - ORANGE,Neuro,2026-12-05 22:48:34,2026-12-06 00:24:24,96,SMART,ortega,yang,Caused by ED Diversion
+UCI Health - Placentia-Linda,ED,2026-12-05 23:45:06,2026-12-06 01:45:06,120,ken,joy,Hannah,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-05 23:58:30,2026-12-06 01:59:10,121,hariri,Cindy,VERONICA,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-05 23:58:30,2026-12-06 01:58:30,120,hariri,Cindy,VERONICA,"holding multiple traumas, with 2 incoming. No open beds at this time."
+St. Joseph Hospital,Cardiac,2026-12-06 00:10:31,2026-12-06 02:11:10,121,Justin Anderson,Meann Nguyen,Lizzy Geringer,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-06 00:10:31,2026-12-06 02:10:31,120,Justin Anderson,Meann Nguyen,Lizzy Geringer,
+St. Joseph Hospital,Neuro,2026-12-06 00:10:31,2026-12-06 02:11:10,121,Justin Anderson,Meann Nguyen,Lizzy Geringer,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-06 00:31:43,2026-12-06 02:32:10,120,julie,winnie,STEVE,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-06 00:31:43,2026-12-06 02:31:43,120,julie,winnie,STEVE,
+UCI Health - Fountain Valley,Neuro,2026-12-06 00:31:43,2026-12-06 02:32:10,120,julie,winnie,STEVE,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-06 01:16:59,2026-12-06 03:17:10,120,DR. P LE,Chris RN,Chris RN,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-06 01:16:59,2026-12-06 03:16:59,120,DR. P LE,Chris RN,Chris RN,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Trauma,2026-12-06 01:54:05,2026-12-06 03:27:36,94,Dr Sui,Ross/Kelly,Cindy,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-06 01:59:49,2026-12-06 02:23:45,24,Dr Hariri,Cindy RN,Cindy RN,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-06 01:59:49,2026-12-06 02:23:45,24,Dr Hariri,Cindy RN,Cindy RN,
+St. Joseph Hospital,Cardiac,2026-12-06 02:12:33,2026-12-06 04:07:46,115,DR. ASH,Meann-RN,Rachel N,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-06 02:12:33,2026-12-06 04:07:46,115,DR. ASH,Meann-RN,Rachel N,
+St. Joseph Hospital,Neuro,2026-12-06 02:12:33,2026-12-06 04:07:46,115,DR. ASH,Meann-RN,Rachel N,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-06 02:33:43,2026-12-06 02:45:16,12,Steven Swayne,JULIE,Winnie RN,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-06 02:33:43,2026-12-06 02:45:16,12,Steven Swayne,JULIE,Winnie RN,6 ICU 2 DOU
+UCI Health - Fountain Valley,Neuro,2026-12-06 02:33:43,2026-12-06 02:45:16,12,Steven Swayne,JULIE,Winnie RN,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-06 03:53:59,2026-12-06 05:54:11,120,"RAZEL, CHARGE","CHRISTINA, HOUSE SUP","KATHERNE, EMT",Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-06 03:53:59,2026-12-06 05:53:59,120,"RAZEL, CHARGE","CHRISTINA, HOUSE SUP","KATHERNE, EMT",
+St. Joseph Hospital,ED,2026-12-06 04:08:46,2026-12-06 06:08:46,120,Dr. Mikhail,Meann-RN,Rachel N,
+St. Joseph Hospital,Neuro,2026-12-06 04:08:46,2026-12-06 06:09:10,120,Dr. Mikhail,Meann-RN,Rachel N,Caused by ED Diversion
+St. Joseph Hospital,Cardiac,2026-12-06 04:08:47,2026-12-06 06:09:10,120,Dr. Mikhail,Meann-RN,Rachel N,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-06 05:56:45,2026-12-06 06:00:50,4,"RAZEL , CHARGE",CHRISTINA HOUSE SUP,"KATHERINE, EMT",
+West Anaheim Medical Center,Cardiac,2026-12-06 05:56:46,2026-12-06 06:00:50,4,"RAZEL , CHARGE",CHRISTINA HOUSE SUP,"KATHERINE, EMT",Caused by ED Diversion
+Garden Grove Hospital and Medical Center,ED,2026-12-06 13:09:16,2026-12-06 15:09:16,120,mario,titus,Vicky,
+UCI HEALTH - ORANGE,Cardiac,2026-12-06 13:55:02,2026-12-06 15:08:19,73,Wray MD,Takara/ Sepi,JOSE,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-06 13:55:02,2026-12-06 15:08:19,73,Wray MD,Takara/ Sepi,JOSE,
+UCI HEALTH - ORANGE,Neuro,2026-12-06 13:55:02,2026-12-06 15:08:19,73,Wray MD,Takara/ Sepi,JOSE,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-06 13:55:40,2026-12-06 15:56:11,121,Dr. Chopra,an le h.s.,erica,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-06 13:55:40,2026-12-06 15:55:40,120,Dr. Chopra,an le h.s.,erica,
+UCI Health - Fountain Valley,Neuro,2026-12-06 13:55:40,2026-12-06 15:56:11,121,Dr. Chopra,an le h.s.,erica,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-06 14:08:24,2026-12-06 16:09:11,121,Kimberly,Steve,Zeneth,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-06 14:08:24,2026-12-06 16:08:24,120,Kimberly,Steve,Zeneth,
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-06 14:55:09,2026-12-06 16:55:09,120,"Jill Patt, base hosp coordinator","Patti Cody, CNO","Mira Shin, ED clinical supervisor",
+La Palma Intercommunity Hospital,ED,2026-12-06 14:55:26,2026-12-06 16:55:26,120,maripen,Lehanne,BL,
+Garden Grove Hospital and Medical Center,ED,2026-12-06 15:20:36,2026-12-06 17:20:36,120,agustus ynares,Veronica Ruiz,Kenneth Apiado,
+UCI Health - Los Alamitos,Cardiac,2026-12-06 15:50:41,2026-12-06 17:51:10,120,mike,Stefano,Mark,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-06 15:50:41,2026-12-06 17:50:41,120,mike,Stefano,Mark,
+UCI Health - Los Alamitos,Neuro,2026-12-06 15:50:41,2026-12-06 17:51:10,120,mike,Stefano,Mark,Caused by ED Diversion
+Kaiser Irvine,ED,2026-12-06 16:06:57,2026-12-06 18:06:57,120,emily,mei,ROY,
+West Anaheim Medical Center,Cardiac,2026-12-06 16:09:35,2026-12-06 18:10:10,121,Kimberly,Steve,ks,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-06 16:09:35,2026-12-06 18:09:35,120,Kimberly,Steve,ks,
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-06 16:57:31,2026-12-06 18:57:31,120,"Jill Patt, base hosp coordinator","Patti Cody, CNO","Mira Shin, ED clinical supervisor",
+La Palma Intercommunity Hospital,ED,2026-12-06 17:20:46,2026-12-06 19:20:46,120,maripen,Lehanne,BL,
+Kaiser Irvine,ED,2026-12-06 18:12:48,2026-12-06 20:12:48,120,emily,mei,ROY,
+West Anaheim Medical Center,Cardiac,2026-12-06 18:31:00,2026-12-06 20:31:10,120,kb,sh,ks,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-06 18:31:00,2026-12-06 20:31:00,120,kb,sh,ks,
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-06 19:02:49,2026-12-06 21:02:49,120,"Jill Patt, base hosp coordinator","Patti Cody, CNO","Mira Shin, ED clinical supervisor",
+West Anaheim Medical Center,Cardiac,2026-12-06 22:07:33,2026-12-07 00:08:10,121,Rohdenberg,Christina HS,Matt Charge,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-06 22:07:33,2026-12-07 00:07:33,120,Rohdenberg,Christina HS,Matt Charge,
+UCI Health - Los Alamitos,Cardiac,2026-12-07 00:44:38,2026-12-07 02:45:09,121,Stefano,ROWAN,julius,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-07 00:44:38,2026-12-07 02:44:38,120,Stefano,ROWAN,julius,
+UCI Health - Los Alamitos,Neuro,2026-12-07 00:44:38,2026-12-07 02:45:09,121,Stefano,ROWAN,julius,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-07 01:22:17,2026-12-07 03:23:10,121,julie,ann,Erika,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-07 01:22:17,2026-12-07 03:22:17,120,julie,ann,Erika,
+UCI Health - Fountain Valley,Neuro,2026-12-07 01:22:17,2026-12-07 03:23:10,121,julie,ann,Erika,Caused by ED Diversion
+UCI Health - Los Alamitos,Cardiac,2026-12-07 02:47:53,2026-12-07 04:48:10,120,Stefano,ROWEN-HS,JULIUS-CN,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-07 02:47:53,2026-12-07 04:47:53,120,Stefano,ROWEN-HS,JULIUS-CN,
+UCI Health - Los Alamitos,Neuro,2026-12-07 02:47:53,2026-12-07 04:48:10,120,Stefano,ROWEN-HS,JULIUS-CN,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-07 05:16:12,2026-12-07 07:16:12,120,"ALA S, HOUSE SUP","JILL P, ER MANAGER","JAYLEN G, RN",ED SATURATION
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-07 08:47:55,2026-12-07 10:47:55,120,Monique McFarland HS,Jill Patt BHC,Jon Mercado Charge RN/MICN,
+West Anaheim Medical Center,Cardiac,2026-12-07 10:47:55,2026-12-07 11:40:48,53,CN,jb,ks,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-07 10:47:55,2026-12-07 11:40:48,53,CN,jb,ks,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-07 12:12:57,2026-12-07 12:50:39,38,DR CASEY BITENHUYS,Gen Le,jill debrosky,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-07 12:12:57,2026-12-07 12:50:39,38,DR CASEY BITENHUYS,Gen Le,jill debrosky,
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-07 12:15:38,2026-12-07 14:15:38,120,Monique McFarland HS,Jill Patt BHC,Jon Mercado Charge RN/MICN,
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-07 12:15:39,2026-12-07 14:16:10,121,Susie HOuse SUP,A Ali,J Rosenberg,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-07 12:15:39,2026-12-07 14:15:39,120,Susie HOuse SUP,A Ali,J Rosenberg,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-07 12:15:39,2026-12-07 14:16:10,121,Susie HOuse SUP,A Ali,J Rosenberg,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-07 12:26:39,2026-12-07 14:27:10,121,dr wali,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-07 12:26:39,2026-12-07 14:26:39,120,dr wali,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-07 12:26:39,2026-12-07 14:27:10,121,dr wali,T SPENCER,B ROMAN,Caused by ED Diversion
+UCI Health - Irvine,ED,2026-12-07 12:41:59,2026-12-07 14:41:59,120,Morrissey,Decker,morrissey,
+Kaiser Anaheim,ED,2026-12-07 13:43:49,2026-12-07 15:43:49,120,Abegail,CAROLINE,ROSIE,
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-07 14:16:48,2026-12-07 14:51:04,34,chioldress,,drfg,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-07 14:16:48,2026-12-07 14:51:04,34,chioldress,,drfg,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-07 14:16:48,2026-12-07 14:51:04,34,chioldress,,drfg,Caused by ED Diversion
+UCI Health - Placentia-Linda,ED,2026-12-07 14:21:18,2026-12-07 15:01:55,41,Kim Nichiols,Rhonda Saucedo,Kim Parra,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-07 14:50:42,2026-12-07 16:51:10,120,Buitenhuys,,geneiver,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-07 14:50:42,2026-12-07 16:50:42,120,Buitenhuys,,geneiver,
+UCI Health - Fountain Valley,Cardiac,2026-12-07 14:52:05,2026-12-07 16:52:10,120,julie,lisa,jp,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-07 14:52:05,2026-12-07 16:52:05,120,julie,lisa,jp,
+UCI Health - Fountain Valley,Neuro,2026-12-07 14:52:05,2026-12-07 16:52:10,120,julie,lisa,jp,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-07 14:55:18,2026-12-07 16:56:09,121,dr wali,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-07 14:55:18,2026-12-07 16:55:18,120,dr wali,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-07 14:55:18,2026-12-07 16:56:09,121,dr wali,T SPENCER,B ROMAN,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-07 15:16:38,2026-12-07 17:17:10,121,Jourdin,CHIQUI,ZACH,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-07 15:16:38,2026-12-07 17:16:38,120,Jourdin,CHIQUI,ZACH,
+UCI Health - Irvine,ED,2026-12-07 15:33:18,2026-12-07 16:24:30,51,Morrisey,Decker,morrissey,
+Kaiser Anaheim,ED,2026-12-07 15:45:28,2026-12-07 17:44:34,119,JEFF S,CAROLINE R,MIKE R,
+Saddleback Memorial Medical Center,Cardiac,2026-12-07 16:24:50,2026-12-07 18:25:10,120,JoAnn,JASON,Joann,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-07 16:24:50,2026-12-07 18:24:50,120,JoAnn,JASON,Joann,
+Saddleback Memorial Medical Center,Neuro,2026-12-07 16:24:50,2026-12-07 18:25:10,120,JoAnn,JASON,Joann,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-07 16:36:15,2026-12-07 18:36:15,120,Leahanne,Rhoda,RoseAnn,
+Hoag Hospital Irvine,Cardiac,2026-12-07 16:41:38,2026-12-07 18:42:10,121,"Dr. K. Reed, Lead ED MD","K.Browne, RN House Sup","A.Agar, RN ED CN",Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-07 16:41:38,2026-12-07 18:41:38,120,"Dr. K. Reed, Lead ED MD","K.Browne, RN House Sup","A.Agar, RN ED CN",
+UCI Health - Los Alamitos,Cardiac,2026-12-07 16:51:38,2026-12-07 18:52:10,121,Stefano,DANIELLE,MIKE,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-07 16:51:38,2026-12-07 18:51:38,120,Stefano,DANIELLE,MIKE,
+UCI Health - Los Alamitos,Neuro,2026-12-07 16:51:38,2026-12-07 18:52:10,121,Stefano,DANIELLE,MIKE,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-07 16:52:58,2026-12-07 18:53:10,120,Dr Pha Le,Gen Le,jill debrosky,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-07 16:52:58,2026-12-07 18:52:58,120,Dr Pha Le,Gen Le,jill debrosky,
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-07 16:57:46,2026-12-07 18:18:28,81,DR NAFEEI,T SPENCER,B ROMAN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-07 16:57:46,2026-12-07 18:18:28,81,DR NAFEEI,T SPENCER,B ROMAN,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-07 16:57:46,2026-12-07 18:18:28,81,DR NAFEEI,T SPENCER,B ROMAN,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-07 17:26:02,2026-12-07 19:26:10,120,CA,jb,ks,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-07 17:26:02,2026-12-07 19:26:02,120,CA,jb,ks,
+Kaiser Anaheim,ED,2026-12-07 17:45:02,2026-12-07 19:45:02,120,jeff,CAROLINE,MIKE,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-07 17:45:21,2026-12-07 18:26:15,41,Dr Viray,Liz RN House Supervisor,Javier RN Charge,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-07 17:45:21,2026-12-07 18:26:15,41,Dr Viray,Liz RN House Supervisor,Javier RN Charge,
+UCI Health - Placentia-Linda,ED,2026-12-07 17:54:22,2026-12-07 19:54:22,120,kim nichols,Rhonda Saucedo,Kim Parra,
+Saddleback Memorial Medical Center,Cardiac,2026-12-07 18:26:09,2026-12-07 20:26:10,120,JASON,Luke,Joann,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-07 18:26:09,2026-12-07 20:26:09,120,JASON,Luke,Joann,
+Saddleback Memorial Medical Center,Neuro,2026-12-07 18:26:09,2026-12-07 20:26:10,120,JASON,Luke,Joann,Caused by ED Diversion
+Garden Grove Hospital and Medical Center,ED,2026-12-07 18:33:51,2026-12-07 20:33:51,120,Mario CNO,Claire HS,Min CN,CEDOCS 4
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-07 18:37:31,2026-12-07 20:37:31,120,Jill Patt BHC,,Jon Mercado Charge RN/MICN,
+La Palma Intercommunity Hospital,ED,2026-12-07 18:38:09,2026-12-07 20:38:08,120,Leahanne,Rhoda,RoseAnn,
+UCI Health - Los Alamitos,Cardiac,2026-12-07 18:53:27,2026-12-07 20:54:10,121,Stefano,rowen,frank,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-07 18:53:27,2026-12-07 20:53:27,120,Stefano,rowen,frank,
+UCI Health - Los Alamitos,Neuro,2026-12-07 18:53:27,2026-12-07 20:54:10,121,Stefano,rowen,frank,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-07 18:55:27,2026-12-07 20:56:10,121,Dr Bailey,Gen Le,jill debrosky,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-07 18:55:27,2026-12-07 20:55:27,120,Dr Bailey,Gen Le,jill debrosky,
+St. Joseph Hospital,Cardiac,2026-12-07 19:05:33,2026-12-07 21:06:11,121,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-07 19:05:33,2026-12-07 21:05:33,120,Shniter MD,Robert RN,Dalia G,
+St. Joseph Hospital,Neuro,2026-12-07 19:05:33,2026-12-07 21:06:11,121,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+Hoag Hospital Irvine,Cardiac,2026-12-07 19:20:37,2026-12-07 21:21:11,121,Janelle Griggs,Kellie Brown,Mabel Salas,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-07 19:20:37,2026-12-07 21:20:37,120,Janelle Griggs,Kellie Brown,Mabel Salas,
+West Anaheim Medical Center,Cardiac,2026-12-07 19:28:52,2026-12-07 21:29:10,120,MR,MCPARTLIN,pn,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-07 19:28:52,2026-12-07 21:28:52,120,MR,MCPARTLIN,pn,
+UCI Health - Irvine,ED,2026-12-07 19:31:51,2026-12-07 21:31:51,120,Mark Leeson,Dr Alexis Koda,Mark Leeson,
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-07 19:39:27,2026-12-07 21:40:10,121,Alaine,Nicole,DANIELLE,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-07 19:39:27,2026-12-07 21:39:27,120,Alaine,Nicole,DANIELLE,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-07 19:39:27,2026-12-07 21:40:10,121,Alaine,Nicole,DANIELLE,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-07 19:46:06,2026-12-07 21:46:06,120,JAZMIN,KATHLEEN,KORI,
+UCI HEALTH - ORANGE,Cardiac,2026-12-07 19:50:06,2026-12-07 21:50:10,120,donald,walls-smith,HArmon,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-07 19:50:06,2026-12-07 21:50:06,120,donald,walls-smith,HArmon,
+UCI HEALTH - ORANGE,Neuro,2026-12-07 19:50:06,2026-12-07 21:50:10,120,donald,walls-smith,HArmon,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-07 20:01:00,2026-12-07 22:01:10,120,lisa,Ritter,michelle,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-07 20:01:00,2026-12-07 22:01:00,120,lisa,Ritter,michelle,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-07 20:01:00,2026-12-07 22:01:10,120,lisa,Ritter,michelle,Caused by ED Diversion
+Anaheim Regional Medical Center,Cardiac,2026-12-07 20:01:30,2026-12-07 22:02:10,121,Autumn K. ER Director,,"KEKOA, CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-07 20:01:30,2026-12-07 22:01:30,120,Autumn K. ER Director,,"KEKOA, CSM",CEDOC 5
+Saddleback Memorial Medical Center,Cardiac,2026-12-07 20:31:07,2026-12-07 22:23:15,112,JASON RN,Luke RN,chase moore RN,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-07 20:31:07,2026-12-07 22:23:15,112,JASON RN,Luke RN,chase moore RN,
+Saddleback Memorial Medical Center,Neuro,2026-12-07 20:31:07,2026-12-07 22:23:15,112,JASON RN,Luke RN,chase moore RN,Caused by ED Diversion
+Garden Grove Hospital and Medical Center,ED,2026-12-07 20:35:02,2026-12-07 22:35:02,120,Mario CNO,Claire HS,Min CN,CEDOCS 4
+La Palma Intercommunity Hospital,ED,2026-12-07 20:49:19,2026-12-07 22:49:19,120,AYMAN,madonna,Des,
+St. Joseph Hospital,Cardiac,2026-12-07 21:07:45,2026-12-07 23:08:10,120,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-07 21:07:45,2026-12-07 23:07:45,120,Shniter MD,Robert RN,Dalia G,
+St. Joseph Hospital,Neuro,2026-12-07 21:07:45,2026-12-07 23:08:10,120,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-07 21:08:14,2026-12-07 21:08:46,1,Kha Nguyen MD,Mark B CRN,Mark B CRN,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-07 21:08:14,2026-12-07 21:08:46,1,Kha Nguyen MD,Mark B CRN,Mark B CRN,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-07 21:09:13,2026-12-07 22:03:28,54,Kha Nguyen MD,mark b  crn,Mark B CRN,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-07 21:09:13,2026-12-07 22:03:28,54,Kha Nguyen MD,mark b  crn,Mark B CRN,
+Hoag Hospital Irvine,Cardiac,2026-12-07 21:23:52,2026-12-07 23:24:11,120,Janelle Griggs,Tami Czerwin,Mabel Salas,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-07 21:23:52,2026-12-07 23:23:52,120,Janelle Griggs,Tami Czerwin,Mabel Salas,
+West Anaheim Medical Center,Cardiac,2026-12-07 21:30:22,2026-12-07 22:43:13,73,MR,MCPARTLIN,pn,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-07 21:30:22,2026-12-07 22:43:13,73,MR,MCPARTLIN,pn,
+UCI Health - Los Alamitos,Cardiac,2026-12-07 21:32:08,2026-12-07 23:32:10,120,ROWEN,Franklin,NF,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-07 21:32:08,2026-12-07 23:32:08,120,ROWEN,Franklin,NF,
+UCI Health - Los Alamitos,Neuro,2026-12-07 21:32:08,2026-12-07 23:32:10,120,ROWEN,Franklin,NF,Caused by ED Diversion
+UCI Health - Irvine,ED,2026-12-07 21:35:10,2026-12-07 22:50:21,75,Mark Leeson,Dr Kelly Lew,Mark Leeson,
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-07 21:42:10,2026-12-07 23:43:10,121,autumn,Alaine,Alexis,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-07 21:42:10,2026-12-07 23:42:10,120,autumn,Alaine,Alexis,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-07 21:42:10,2026-12-07 23:43:10,121,autumn,Alaine,Alexis,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-07 21:48:09,2026-12-07 23:48:09,120,KORI,KATHLEEN,jasmin,
+UCI HEALTH - ORANGE,Cardiac,2026-12-07 21:50:33,2026-12-07 23:51:11,121,donald,salas,HArmon,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-07 21:50:33,2026-12-07 23:50:33,120,donald,salas,HArmon,
+UCI HEALTH - ORANGE,Neuro,2026-12-07 21:50:33,2026-12-07 23:51:11,121,donald,salas,HArmon,Caused by ED Diversion
+Anaheim Regional Medical Center,Cardiac,2026-12-07 22:15:08,2026-12-08 00:15:11,120,"Autumn K, ER director",,"KEKOA, CSM",Caused by ED Diversion
+Anaheim Regional Medical Center,ED,2026-12-07 22:15:08,2026-12-08 00:15:08,120,"Autumn K, ER director",,"KEKOA, CSM",CEDOC 5
+La Palma Intercommunity Hospital,ED,2026-12-07 22:51:44,2026-12-08 00:51:44,120,AYMAN,madona,Des,
+Kaiser Irvine,ED,2026-12-07 23:08:11,2026-12-08 01:08:11,120,EMILY -MANAGER,LEV- CN,SELINA- WCT,
+St. Joseph Hospital,Cardiac,2026-12-07 23:09:10,2026-12-07 23:42:57,34,Hughes MD,Robert RN,Dalia G,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-07 23:09:10,2026-12-07 23:42:57,34,Hughes MD,Robert RN,Dalia G,
+St. Joseph Hospital,Neuro,2026-12-07 23:09:10,2026-12-07 23:42:57,34,Hughes MD,Robert RN,Dalia G,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-07 23:10:23,2026-12-07 23:54:53,44,Ostovar MD,Mark B CRN,Mark B CRN,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-07 23:10:23,2026-12-07 23:54:53,44,Ostovar MD,Mark B CRN,Mark B CRN,
+Hoag Hospital Irvine,Cardiac,2026-12-07 23:26:31,2026-12-08 01:27:12,121,Janelle Griggs,Tami Czerwin,Mabel Salas,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-07 23:26:31,2026-12-08 01:26:31,120,Janelle Griggs,Tami Czerwin,Mabel Salas,
+UCI Health - Los Alamitos,Cardiac,2026-12-07 23:33:06,2026-12-08 01:33:12,120,rowan,Stefano,frank,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-07 23:33:06,2026-12-08 01:33:06,120,rowan,Stefano,frank,
+UCI Health - Los Alamitos,Neuro,2026-12-07 23:33:06,2026-12-08 01:33:12,120,rowan,Stefano,frank,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-07 23:33:09,2026-12-08 01:33:09,120,"Jill P, Nurse Manager","Ala S, House Sup","JAYLEN G, RN",Saturation
+UCI Health - Placentia-Linda,ED,2026-12-07 23:40:37,2026-12-08 01:40:37,120,nik m,ken b,carolyn c,
+Kaiser Anaheim,ED,2026-12-07 23:49:13,2026-12-08 01:49:13,120,Karla,KATHLEEN,jasmin,
+West Anaheim Medical Center,Cardiac,2026-12-07 23:49:31,2026-12-08 01:50:10,121,Bogseth MD,Henry HS,Matt Charge,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-07 23:49:31,2026-12-08 01:49:31,120,Bogseth MD,Henry HS,Matt Charge,
+Saddleback Memorial Medical Center,Cardiac,2026-12-08 00:52:46,2026-12-08 02:15:46,83,JASON RN,Luke RN,chase moore RN,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-08 00:52:46,2026-12-08 02:15:46,83,JASON RN,Luke RN,chase moore RN,
+Saddleback Memorial Medical Center,Neuro,2026-12-08 00:52:46,2026-12-08 02:15:46,83,JASON RN,Luke RN,chase moore RN,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 00:54:21,2026-12-08 02:55:10,121,Ostovar MD,Mark B CRN,Mark B CRN,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-08 00:54:21,2026-12-08 02:54:21,120,Ostovar MD,Mark B CRN,Mark B CRN,
+La Palma Intercommunity Hospital,ED,2026-12-08 00:54:27,2026-12-08 02:54:27,120,Leahanne,madonna,rollan,
+UCI Health - Fountain Valley,Cardiac,2026-12-08 01:00:21,2026-12-08 03:01:10,121,julie,Anh-HS/Winnie,John R.,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-08 01:00:21,2026-12-08 03:00:21,120,julie,Anh-HS/Winnie,John R.,
+UCI Health - Fountain Valley,Neuro,2026-12-08 01:00:21,2026-12-08 03:01:10,121,julie,Anh-HS/Winnie,John R.,Caused by ED Diversion
+Kaiser Irvine,ED,2026-12-08 01:09:54,2026-12-08 03:09:54,120,EMILY-MANAGER,TAMMY- CHARGE NURSE,SELINA-WCT,
+Kaiser Anaheim,ED,2026-12-08 01:50:53,2026-12-08 03:21:12,90,mike,KATHLEEN,jasmin,
+West Anaheim Medical Center,Cardiac,2026-12-08 01:51:33,2026-12-08 03:52:10,121,Bogseth MD,Henry HS,Matt Charge,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-08 01:51:33,2026-12-08 03:51:33,120,Bogseth MD,Henry HS,Matt Charge,
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 01:57:26,2026-12-08 02:28:55,32,lisa,Ritter,michelle,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 01:57:26,2026-12-08 02:28:55,32,lisa,Ritter,michelle,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 01:57:26,2026-12-08 02:28:55,32,lisa,Ritter,michelle,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-08 02:57:08,2026-12-08 04:57:08,120,Leahanne,madonna,rollan,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-08 03:39:54,2026-12-08 04:37:47,58,hazel,dr. waN,elizabeth,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-08 03:39:54,2026-12-08 04:37:47,58,hazel,dr. waN,elizabeth,
+Kaiser Irvine,ED,2026-12-08 03:47:20,2026-12-08 05:47:20,120,emily,LEV,SELINA,
+West Anaheim Medical Center,Cardiac,2026-12-08 03:53:39,2026-12-08 05:54:11,121,MR,bogseth,pn,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-08 03:53:39,2026-12-08 05:53:39,120,MR,bogseth,pn,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 04:01:38,2026-12-08 05:40:28,99,ostovar,Borci RN,Borci RN,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-08 04:01:38,2026-12-08 05:40:28,99,ostovar,Borci RN,Borci RN,
+Saddleback Memorial Medical Center,Cardiac,2026-12-08 04:23:54,2026-12-08 05:01:44,38,JASON RN,Luke RN,chase moore RN,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-08 04:23:54,2026-12-08 05:01:44,38,JASON RN,Luke RN,chase moore RN,
+Saddleback Memorial Medical Center,Neuro,2026-12-08 04:23:54,2026-12-08 05:01:44,38,JASON RN,Luke RN,chase moore RN,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-08 05:55:49,2026-12-08 06:58:27,63,MR,bogseth,pn,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-08 05:55:49,2026-12-08 06:58:27,63,MR,bogseth,pn,
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 07:19:20,2026-12-08 09:19:20,120,Jill Patt BHC,,Jon Mercado Charge RN/MICN,
+Kaiser Irvine,ED,2026-12-08 07:49:51,2026-12-08 09:49:51,120,Dr. Akasheh,"TAWNAE, ACD","David, WCT",
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 08:04:25,2026-12-08 10:05:11,121,jonathan,,yeh,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-08 08:04:25,2026-12-08 10:04:25,120,jonathan,,yeh,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-08 08:49:40,2026-12-08 10:11:06,81,Dr Huynh,Liz HS, KT MICN,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-08 08:49:40,2026-12-08 10:11:06,81,Dr Huynh,Liz HS, KT MICN,
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 09:34:48,2026-12-08 11:35:11,120,Childress,Sampson,PREMAC,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 09:34:48,2026-12-08 11:34:48,120,Childress,Sampson,PREMAC,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 09:34:48,2026-12-08 11:35:11,120,Childress,Sampson,PREMAC,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 10:12:03,2026-12-08 12:12:03,120,Monique McFarland HS,Jill Patt BHC,Jon Mercado Charge RN/MICN,
+Kaiser Irvine,ED,2026-12-08 10:14:41,2026-12-08 12:14:41,120,Dr. Akasheh,"TAWNAE, ACD","David, WCT",
+Orange Coast Memorial Medical Center,ED,2026-12-08 10:26:47,2026-12-08 12:26:47,120,Johnathan P,Dr Hansen,Robert L,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 10:26:48,2026-12-08 12:27:11,120,Johnathan P,Dr Hansen,Robert L,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-08 10:45:52,2026-12-08 12:45:52,120,Leahanne,Rhoda,RoseAnn,
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 11:38:44,2026-12-08 13:38:56,120,Adam A MICN,Chris C Director,Jenael R BHC,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 11:38:44,2026-12-08 13:38:56,120,Adam A MICN,Chris C Director,Jenael R BHC,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 11:38:44,2026-12-08 13:38:56,120,Adam A MICN,Chris C Director,Jenael R BHC,Caused by ED Diversion
+UCI HEALTH - ORANGE,Cardiac,2026-12-08 11:44:52,2026-12-08 13:45:11,120,Huddleston,Katzer,Flores,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-08 11:44:52,2026-12-08 13:44:52,120,Huddleston,Katzer,Flores,
+UCI HEALTH - ORANGE,Neuro,2026-12-08 11:44:52,2026-12-08 13:45:11,120,Huddleston,Katzer,Flores,Caused by ED Diversion
+Kaiser Irvine,ED,2026-12-08 12:18:37,2026-12-08 14:18:37,120,Dr. Kim,"JEFF, ACD","David, WCT",
+UCI Health - Fountain Valley,Cardiac,2026-12-08 12:18:57,2026-12-08 14:19:10,120,dr. wang,julie/an le h.s.,erica,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-08 12:18:57,2026-12-08 14:18:57,120,dr. wang,julie/an le h.s.,erica,
+UCI Health - Fountain Valley,Neuro,2026-12-08 12:18:57,2026-12-08 14:19:10,120,dr. wang,julie/an le h.s.,erica,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 12:30:05,2026-12-08 14:30:09,120,Johnathan P,Dr Kim Tan Nguyen,Robert L,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-08 12:30:05,2026-12-08 14:30:05,120,Johnathan P,Dr Kim Tan Nguyen,Robert L,
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 12:39:48,2026-12-08 14:39:48,120,Monique McFarland HS,Jill Patt BHC,Jon Mercado Charge RN/MICN,
+UCI HEALTH - ORANGE,Trauma,2026-12-08 12:59:36,2026-12-08 15:03:27,124,Huddleston,Katzer,Flores,
+UCI Health - Los Alamitos,Cardiac,2026-12-08 13:06:23,2026-12-08 15:07:10,121,thach,STEPANO,PAM,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-08 13:06:23,2026-12-08 15:06:23,120,thach,STEPANO,PAM,
+UCI Health - Los Alamitos,Neuro,2026-12-08 13:06:23,2026-12-08 15:07:10,121,thach,STEPANO,PAM,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-08 13:17:34,2026-12-08 15:17:34,120,leahnne,Rhoda,rose,
+UCI HEALTH - ORANGE,Cardiac,2026-12-08 13:46:34,2026-12-08 15:47:11,121,Huddleston,Katzer,Flores,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-08 13:46:34,2026-12-08 15:46:34,120,Huddleston,Katzer,Flores,
+UCI HEALTH - ORANGE,Neuro,2026-12-08 13:46:34,2026-12-08 15:47:11,121,Huddleston,Katzer,Flores,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 13:57:27,2026-12-08 15:58:10,121,Riva HS,Childress Director,Ali MICN,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 13:57:27,2026-12-08 15:57:27,120,Riva HS,Childress Director,Ali MICN,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 13:57:27,2026-12-08 15:58:10,121,Riva HS,Childress Director,Ali MICN,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-08 14:20:32,2026-12-08 16:21:10,121,dr. wang,julie/an h.s,erica,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-08 14:20:32,2026-12-08 16:20:32,120,dr. wang,julie/an h.s,erica,
+UCI Health - Fountain Valley,Neuro,2026-12-08 14:20:32,2026-12-08 16:21:10,121,dr. wang,julie/an h.s,erica,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-08 14:22:38,2026-12-08 16:22:03,119,Dr Ghurhabi,Liz house sup,Karina/KT,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-08 14:22:38,2026-12-08 16:22:03,119,Dr Ghurhabi,Liz house sup,Karina/KT,
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 14:34:01,2026-12-08 16:34:10,120,Johnathan P,Dr Kim Tan Nguyen,Robert L,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-08 14:34:01,2026-12-08 16:34:01,120,Johnathan P,Dr Kim Tan Nguyen,Robert L,
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-08 14:34:12,2026-12-08 16:35:10,121,Tory S,Dr. Krieger,Brian M,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-08 14:34:12,2026-12-08 16:34:12,120,Tory S,Dr. Krieger,Brian M,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-08 14:34:12,2026-12-08 16:35:10,121,Tory S,Dr. Krieger,Brian M,Caused by ED Diversion
+Kaiser Anaheim,ED,2026-12-08 15:08:42,2026-12-08 17:08:42,120,Abegail,CAROLINE,ROSIE,
+UCI Health - Los Alamitos,Cardiac,2026-12-08 15:16:09,2026-12-08 17:16:10,120,PAMELA,Stefano,THACH,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-08 15:16:09,2026-12-08 17:16:09,120,PAMELA,Stefano,THACH,
+UCI Health - Los Alamitos,Neuro,2026-12-08 15:16:09,2026-12-08 17:16:10,120,PAMELA,Stefano,THACH,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 15:17:54,2026-12-08 17:17:54,120,Monique McFarland HS,Jill Patt BHC,Jon Mercado Charge RN/MICN,
+Saddleback Memorial Medical Center,Cardiac,2026-12-08 15:18:08,2026-12-08 17:18:10,120,js,jl,ed,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-08 15:18:08,2026-12-08 17:18:08,120,js,jl,ed,
+Saddleback Memorial Medical Center,Neuro,2026-12-08 15:18:08,2026-12-08 17:18:10,120,js,jl,ed,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-08 15:42:11,2026-12-08 17:42:11,120,leahnne,Rhoda,jn,
+UCI HEALTH - ORANGE,Cardiac,2026-12-08 15:48:52,2026-12-08 17:06:23,78,Huddleston,Katzer,Flores,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-08 15:48:52,2026-12-08 17:06:23,78,Huddleston,Katzer,Flores,
+UCI HEALTH - ORANGE,Neuro,2026-12-08 15:48:52,2026-12-08 17:06:23,78,Huddleston,Katzer,Flores,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 15:59:33,2026-12-08 18:00:09,121,Liza HS,Childress Director,Adam MICN,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 15:59:33,2026-12-08 17:59:33,120,Liza HS,Childress Director,Adam MICN,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 15:59:33,2026-12-08 18:00:09,121,Liza HS,Childress Director,Adam MICN,Caused by ED Diversion
+West Anaheim Medical Center,Cardiac,2026-12-08 16:07:00,2026-12-08 18:07:10,120,Dr Fernando,Emi,MARCO,Caused by ED Diversion
+West Anaheim Medical Center,ED,2026-12-08 16:07:00,2026-12-08 18:07:00,120,Dr Fernando,Emi,MARCO,
+St. Joseph Hospital,Cardiac,2026-12-08 16:16:21,2026-12-08 18:17:10,121,r.gutierrez,Dr. Navarro,l.s,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-08 16:16:21,2026-12-08 18:16:21,120,r.gutierrez,Dr. Navarro,l.s,
+St. Joseph Hospital,Neuro,2026-12-08 16:16:21,2026-12-08 18:17:10,121,r.gutierrez,Dr. Navarro,l.s,Caused by ED Diversion
+UCI Health - Fountain Valley,Cardiac,2026-12-08 16:22:16,2026-12-08 18:23:10,121,Teri,ANH,fj,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-08 16:22:16,2026-12-08 18:22:16,120,Teri,ANH,fj,
+UCI Health - Fountain Valley,Neuro,2026-12-08 16:22:16,2026-12-08 18:23:10,121,Teri,ANH,fj,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 16:35:55,2026-12-08 18:29:25,114,Johnathan P,Dr Kim Tan Nguyen,Robert L,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-08 16:35:55,2026-12-08 18:29:25,114,Johnathan P,Dr Kim Tan Nguyen,Robert L,
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-08 16:36:13,2026-12-08 18:37:10,121,"TORY SPENCER, RN","Kahale, MD","AJ Price, Rn",Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-08 16:36:13,2026-12-08 18:36:13,120,"TORY SPENCER, RN","Kahale, MD","AJ Price, Rn",
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-08 16:36:13,2026-12-08 18:37:10,121,"TORY SPENCER, RN","Kahale, MD","AJ Price, Rn",Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-08 16:49:24,2026-12-08 18:50:10,121,dr ghurabi,Liz HS,KT MICN,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-08 16:49:24,2026-12-08 18:49:24,120,dr ghurabi,Liz HS,KT MICN,
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-08 17:03:57,2026-12-08 17:43:47,40,REBECCA,ANA,averee,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-08 17:03:57,2026-12-08 17:43:47,40,REBECCA,ANA,averee,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-08 17:03:57,2026-12-08 17:43:47,40,REBECCA,ANA,averee,Caused by ED Diversion
+UCI Health - Los Alamitos,Cardiac,2026-12-08 17:18:44,2026-12-08 19:19:09,120,PAM,STEPANO,CONNIE,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-08 17:18:44,2026-12-08 19:18:44,120,PAM,STEPANO,CONNIE,
+UCI Health - Los Alamitos,Neuro,2026-12-08 17:18:44,2026-12-08 19:19:09,120,PAM,STEPANO,CONNIE,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 17:20:47,2026-12-08 19:20:47,120,Monique McFarland HS,Jill Patt BHC,Jon Mercado Charge RN/MICN,
+Kaiser Anaheim,ED,2026-12-08 17:32:39,2026-12-08 19:32:39,120,mike,CAROLINE,ROSIE,
+Saddleback Memorial Medical Center,Cardiac,2026-12-08 17:34:42,2026-12-08 17:48:21,14,JoAnn,JASON,Joann,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-08 17:34:42,2026-12-08 17:48:21,14,JoAnn,JASON,Joann,
+Saddleback Memorial Medical Center,Neuro,2026-12-08 17:34:42,2026-12-08 17:48:21,14,JoAnn,JASON,Joann,Caused by ED Diversion
+Garden Grove Hospital and Medical Center,ED,2026-12-08 17:49:07,2026-12-08 19:49:07,120,MARIO SAVRIC  CNO,AMY DELA CRUZ SUPERVISOR,FRANCIS CUA RN,14 other ed on hospitals diversion
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 18:01:44,2026-12-08 20:02:11,120,Chris Childress RN,Dr. Fryer,"S.Maldonado, RN",Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 18:01:44,2026-12-08 20:01:44,120,Chris Childress RN,Dr. Fryer,"S.Maldonado, RN",
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 18:01:44,2026-12-08 20:02:11,120,Chris Childress RN,Dr. Fryer,"S.Maldonado, RN",Caused by ED Diversion
+Hoag Hospital Irvine,Cardiac,2026-12-08 18:05:29,2026-12-08 20:06:10,121,R. martin,Kelly- HS,Angela-CN,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-08 18:05:29,2026-12-08 20:05:29,120,R. martin,Kelly- HS,Angela-CN,code blue ems inbound
+UCI Health - Placentia-Linda,ED,2026-12-08 18:07:53,2026-12-08 20:07:53,120,kim nichols,Rhonda  Sausedo,Kim Nichols,
+St. Joseph Hospital,Cardiac,2026-12-08 18:18:27,2026-12-08 20:19:11,121,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-08 18:18:27,2026-12-08 20:18:27,120,Shniter MD,Robert RN,Dalia G,
+St. Joseph Hospital,Neuro,2026-12-08 18:18:27,2026-12-08 20:19:11,121,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-08 18:22:07,2026-12-08 20:22:07,120,Rhoda,leahanne,rb,
+UCI Health - Fountain Valley,Cardiac,2026-12-08 18:25:01,2026-12-08 20:25:10,120,Ann HS,Julie CNO,erica w,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-08 18:25:01,2026-12-08 20:25:00,120,Ann HS,Julie CNO,erica w,
+UCI Health - Fountain Valley,Neuro,2026-12-08 18:25:01,2026-12-08 20:25:10,120,Ann HS,Julie CNO,erica w,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-08 18:26:54,2026-12-08 20:27:10,120,anna,Alaine,Rebecca,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-08 18:26:54,2026-12-08 20:26:54,120,anna,Alaine,Rebecca,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-08 18:26:54,2026-12-08 20:27:10,120,anna,Alaine,Rebecca,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-08 18:38:13,2026-12-08 20:39:11,121,"TORY SPENCER, RN","Kahale, MD","AJ Price, Rn",Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-08 18:38:13,2026-12-08 20:38:13,120,"TORY SPENCER, RN","Kahale, MD","AJ Price, Rn",
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-08 18:38:13,2026-12-08 20:39:11,121,"TORY SPENCER, RN","Kahale, MD","AJ Price, Rn",Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-08 18:50:48,2026-12-08 20:51:10,120,dr ghurabi,Liz HS,KT MICN,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-08 18:50:48,2026-12-08 20:50:48,120,dr ghurabi,Liz HS,KT MICN,
+UCI HEALTH - ORANGE,Cardiac,2026-12-08 18:59:54,2026-12-08 21:00:10,120,Huddleston,Katzer,LE,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-08 18:59:54,2026-12-08 20:59:54,120,Huddleston,Katzer,LE,
+UCI HEALTH - ORANGE,Neuro,2026-12-08 18:59:54,2026-12-08 21:00:10,120,Huddleston,Katzer,LE,Caused by ED Diversion
+Orange Coast Memorial Medical Center,Cardiac,2026-12-08 19:01:46,2026-12-08 20:40:10,98,jpinedo,,Md Nguyen,Caused by ED Diversion
+Orange Coast Memorial Medical Center,ED,2026-12-08 19:01:46,2026-12-08 20:40:10,98,jpinedo,,Md Nguyen,
+UCI Health - Los Alamitos,Cardiac,2026-12-08 19:21:50,2026-12-08 21:22:10,120,Stefano,ROWEN-HS,jeannette-CN,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-08 19:21:50,2026-12-08 21:21:50,120,Stefano,ROWEN-HS,jeannette-CN,
+UCI Health - Los Alamitos,Neuro,2026-12-08 19:21:50,2026-12-08 21:22:10,120,Stefano,ROWEN-HS,jeannette-CN,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 19:23:32,2026-12-08 21:23:32,120,melissa,PATTI,Laura,
+Kaiser Anaheim,ED,2026-12-08 19:38:18,2026-12-08 21:38:18,120,KORI,KAT,jasmin,
+Garden Grove Hospital and Medical Center,ED,2026-12-08 19:50:14,2026-12-08 21:50:14,120,Mario CNO,Claire HS,Min CN,CEDOCS 5
+Saddleback Memorial Medical Center,Cardiac,2026-12-08 19:57:07,2026-12-08 21:57:10,120,JASON RN,,Natasha RN,Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-08 19:57:07,2026-12-08 21:57:07,120,JASON RN,,Natasha RN,
+Saddleback Memorial Medical Center,Neuro,2026-12-08 19:57:07,2026-12-08 21:57:10,120,JASON RN,,Natasha RN,Caused by ED Diversion
+UCI Health - Placentia-Linda,ED,2026-12-08 20:09:28,2026-12-08 22:09:28,120,Kim N,Nik M,carolyn c,
+Hoag Hospital Irvine,Cardiac,2026-12-08 20:12:01,2026-12-08 22:12:10,120,Janell griggs,"Stacie Lealand, House sup","Pretty McLendon, CN",Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-08 20:12:01,2026-12-08 22:12:01,120,Janell griggs,"Stacie Lealand, House sup","Pretty McLendon, CN",
+St. Joseph Hospital,Cardiac,2026-12-08 20:20:14,2026-12-08 22:21:10,121,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-08 20:20:14,2026-12-08 22:20:14,120,Shniter MD,Robert RN,Dalia G,
+St. Joseph Hospital,Neuro,2026-12-08 20:20:14,2026-12-08 22:21:10,121,Shniter MD,Robert RN,Dalia G,Caused by ED Diversion
+La Palma Intercommunity Hospital,ED,2026-12-08 20:23:19,2026-12-08 22:23:19,120,Leahanne,irene,anabelle,
+UCI Health - Fountain Valley,Cardiac,2026-12-08 20:26:29,2026-12-08 22:27:10,121,marion,,Erika,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-08 20:26:29,2026-12-08 22:26:29,120,marion,,Erika,
+UCI Health - Fountain Valley,Neuro,2026-12-08 20:26:29,2026-12-08 22:27:10,121,marion,,Erika,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 20:27:15,2026-12-08 22:28:10,121,Michelle Brant RN,Dr Hollaway,Sakol Chomchavalit RN,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 20:27:15,2026-12-08 22:27:15,120,Michelle Brant RN,Dr Hollaway,Sakol Chomchavalit RN,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 20:27:15,2026-12-08 22:28:10,121,Michelle Brant RN,Dr Hollaway,Sakol Chomchavalit RN,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,Cardiac,2026-12-08 20:40:16,2026-12-08 21:41:03,61,Tory S,Dr. Feng,Brian M,Caused by ED Diversion
+ST. JUDE MEDICAL CENTER,ED,2026-12-08 20:40:16,2026-12-08 21:41:03,61,Tory S,Dr. Feng,Brian M,
+ST. JUDE MEDICAL CENTER,Neuro,2026-12-08 20:40:16,2026-12-08 21:41:03,61,Tory S,Dr. Feng,Brian M,Caused by ED Diversion
+South Coast Global Medical Center,ED,2026-12-08 20:51:29,2026-12-08 21:58:44,67,Theresa,anna,daniel,
+ORANGE COUNTY GLOBAL MEDICAL CENTER,Cardiac,2026-12-08 20:51:52,2026-12-08 20:59:19,7,Ghurabi,jen,VERONICA,Caused by ED Diversion
+ORANGE COUNTY GLOBAL MEDICAL CENTER,ED,2026-12-08 20:51:52,2026-12-08 20:59:19,7,Ghurabi,jen,VERONICA,NO changes all beds fuul
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-08 20:56:06,2026-12-08 22:56:10,120,Liz,AS,CAS,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-08 20:56:06,2026-12-08 22:56:06,120,Liz,AS,CAS,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-08 20:56:06,2026-12-08 22:56:10,120,Liz,AS,CAS,Caused by ED Diversion
+UCI HEALTH - ORANGE,Cardiac,2026-12-08 21:00:54,2026-12-08 23:00:51,120,yjares,Yang,nguyen,Caused by ED Diversion
+UCI HEALTH - ORANGE,ED,2026-12-08 21:00:54,2026-12-08 23:00:51,120,yjares,Yang,nguyen,
+UCI HEALTH - ORANGE,Neuro,2026-12-08 21:00:54,2026-12-08 23:00:51,120,yjares,Yang,nguyen,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 21:27:17,2026-12-08 23:27:17,120,J. Patt,"Melissa, RN","P. Barber, RN",
+Kaiser Anaheim,ED,2026-12-08 21:42:34,2026-12-08 23:42:34,120,KORI,KATHLEEN,jasmin,
+Saddleback Memorial Medical Center,Cardiac,2026-12-08 21:59:04,2026-12-08 23:59:10,120,"Jason, rn",,"Natasha, RN",Caused by ED Diversion
+Saddleback Memorial Medical Center,ED,2026-12-08 21:59:04,2026-12-08 23:59:04,120,"Jason, rn",,"Natasha, RN",
+Saddleback Memorial Medical Center,Neuro,2026-12-08 21:59:04,2026-12-08 23:59:10,120,"Jason, rn",,"Natasha, RN",Caused by ED Diversion
+Hoag Hospital Irvine,Cardiac,2026-12-08 22:15:08,2026-12-08 23:34:17,79,Griggs,Lealand,mclendon,Caused by ED Diversion
+Hoag Hospital Irvine,ED,2026-12-08 22:15:08,2026-12-08 23:34:17,79,Griggs,Lealand,mclendon,
+St. Joseph Hospital,Cardiac,2026-12-08 22:22:13,2026-12-09 00:23:11,121,Hughes MD,Robert RN,Dalia G,Caused by ED Diversion
+St. Joseph Hospital,ED,2026-12-08 22:22:13,2026-12-09 00:22:13,120,Hughes MD,Robert RN,Dalia G,
+St. Joseph Hospital,Neuro,2026-12-08 22:22:13,2026-12-09 00:23:11,121,Hughes MD,Robert RN,Dalia G,Caused by ED Diversion
+UCI Health - Placentia-Linda,ED,2026-12-08 22:24:29,2026-12-09 00:24:29,120,Kim N,Nik M,carolyn c,
+La Palma Intercommunity Hospital,ED,2026-12-08 22:25:52,2026-12-09 00:25:52,120,Leahanne,irene,anabelle,
+UCI Health - Fountain Valley,Cardiac,2026-12-08 22:28:06,2026-12-09 00:28:10,120,marion,,Erika,Caused by ED Diversion
+UCI Health - Fountain Valley,ED,2026-12-08 22:28:06,2026-12-09 00:28:06,120,marion,,Erika,
+UCI Health - Fountain Valley,Neuro,2026-12-08 22:28:06,2026-12-09 00:28:10,120,marion,,Erika,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,Cardiac,2026-12-08 22:31:53,2026-12-09 00:32:10,120,Michelle Brandt RN,Dr. Fryer,Sakol Chomchavalit RN,Caused by ED Diversion
+HOAG HOSPITAL NEWPORT BEACH,ED,2026-12-08 22:31:53,2026-12-09 00:31:53,120,Michelle Brandt RN,Dr. Fryer,Sakol Chomchavalit RN,
+HOAG HOSPITAL NEWPORT BEACH,Neuro,2026-12-08 22:31:53,2026-12-09 00:32:10,120,Michelle Brandt RN,Dr. Fryer,Sakol Chomchavalit RN,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,Cardiac,2026-12-08 22:58:01,2026-12-09 00:58:11,120,Rachel,Alaine,Alexis,Caused by ED Diversion
+MISSION HOSPITAL MISSION VIEJO,ED,2026-12-08 22:58:01,2026-12-09 00:58:01,120,Rachel,Alaine,Alexis,
+MISSION HOSPITAL MISSION VIEJO,Neuro,2026-12-08 22:58:01,2026-12-09 00:58:11,120,Rachel,Alaine,Alexis,Caused by ED Diversion
+HUNTINGTON BEACH HOSPITAL,ED,2026-12-08 23:30:33,2026-12-09 01:30:33,120,"Melissa, RN","J. Patt, RN","P. Barber, RN",
+Kaiser Anaheim,ED,2026-12-08 23:43:59,2026-12-09 01:43:59,120,KORI,KATHLEEN,jasmin,
+UCI Health - Los Alamitos,Cardiac,2026-12-08 23:47:02,2026-12-09 01:06:28,79,Stefano,ROWEN-HS,jeannette-CN,Caused by ED Diversion
+UCI Health - Los Alamitos,ED,2026-12-08 23:47:02,2026-12-09 01:06:28,79,Stefano,ROWEN-HS,jeannette-CN,
+UCI Health - Los Alamitos,Neuro,2026-12-08 23:47:02,2026-12-09 01:06:28,79,Stefano,ROWEN-HS,jeannette-CN,Caused by ED Diversion
