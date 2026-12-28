@@ -31,7 +31,7 @@ year,month,hospital,apot_p90,apot_mean,patients
 2026,03,Sacramento VA Medical Center,0:17:44,0:11:02,204
 2026,03,Sutter Medical Center - Sacramento,0:38:01,0:23:02,1746
 2026,03,Sutter Roseville Medical Center,0:24:26,0:15:52,397
-2026,03,UC Davis Medical Center,0:28:08,0:16:50,1710
+2026,03,UC Davis Medical Center,0:28:08,0:16:50,1711
 2026,04,"Kaiser Permanente, Roseville Medical Center",0:26:46,0:15:57,467
 2026,04,"Kaiser Permanente, Sacramento Medical Center",0:26:42,0:15:17,1351
 2026,04,"Kaiser Permanente, South Sacramento Medical Center",0:26:28,0:16:06,1552
@@ -73,10 +73,10 @@ year,month,hospital,apot_p90,apot_mean,patients
 2026,07,Mercy San Juan Medical Center,0:26:43,0:17:03,1386
 2026,07,Methodist Hospital of Sacramento,0:27:27,0:18:15,785
 2026,07,Sacramento VA Medical Center,0:15:12,0:10:45,134
-2026,07,Sutter Medical Center - Sacramento,0:37:44,0:22:58,1787
+2026,07,Sutter Medical Center - Sacramento,0:37:44,0:22:58,1788
 2026,07,Sutter Roseville Medical Center,0:22:22,0:15:17,411
 2026,07,UC Davis Medical Center,0:28:37,0:16:48,1822
-2026,08,"Kaiser Permanente, Roseville Medical Center",0:26:51,0:15:52,499
+2026,08,"Kaiser Permanente, Roseville Medical Center",0:26:50,0:15:53,500
 2026,08,"Kaiser Permanente, Sacramento Medical Center",0:26:12,0:15:07,1432
 2026,08,"Kaiser Permanente, South Sacramento Medical Center",0:27:07,0:16:46,1556
 2026,08,Mercy General Hospital,0:27:53,0:17:20,874
@@ -92,7 +92,7 @@ year,month,hospital,apot_p90,apot_mean,patients
 2026,09,"Kaiser Permanente, South Sacramento Medical Center",0:30:58,0:18:49,1462
 2026,09,Mercy General Hospital,0:29:11,0:17:54,917
 2026,09,Mercy Hospital of Folsom,0:29:55,0:17:56,322
-2026,09,Mercy San Juan Medical Center,0:26:54,0:16:59,1441
+2026,09,Mercy San Juan Medical Center,0:26:53,0:16:59,1442
 2026,09,Methodist Hospital of Sacramento,0:25:29,0:17:19,814
 2026,09,Sacramento VA Medical Center,0:14:15,0:10:05,144
 2026,09,Sutter Medical Center - Sacramento,0:38:37,0:23:41,1830
@@ -101,33 +101,33 @@ year,month,hospital,apot_p90,apot_mean,patients
 2026,10,"Kaiser Permanente, Roseville Medical Center",0:25:32,0:16:19,547
 2026,10,"Kaiser Permanente, Sacramento Medical Center",0:27:42,0:15:41,1455
 2026,10,"Kaiser Permanente, South Sacramento Medical Center",0:39:05,0:21:01,1690
-2026,10,Mercy General Hospital,0:30:24,0:17:42,964
+2026,10,Mercy General Hospital,0:30:24,0:17:43,965
 2026,10,Mercy Hospital of Folsom,0:26:58,0:16:36,346
-2026,10,Mercy San Juan Medical Center,0:27:25,0:17:28,1468
+2026,10,Mercy San Juan Medical Center,0:27:24,0:17:29,1470
 2026,10,Methodist Hospital of Sacramento,0:27:50,0:18:12,910
 2026,10,Sacramento VA Medical Center,0:16:10,0:10:25,166
 2026,10,Sutter Medical Center - Sacramento,0:38:01,0:23:29,1872
-2026,10,Sutter Roseville Medical Center,0:25:26,0:16:34,428
+2026,10,Sutter Roseville Medical Center,0:25:31,0:16:39,430
 2026,10,UC Davis Medical Center,0:25:34,0:15:47,1865
-2026,11,"Kaiser Permanente, Roseville Medical Center",0:29:33,0:20:55,536
-2026,11,"Kaiser Permanente, Sacramento Medical Center",0:38:06,0:19:28,1545
-2026,11,"Kaiser Permanente, South Sacramento Medical Center",0:46:45,0:23:54,1578
+2026,11,"Kaiser Permanente, Roseville Medical Center",0:29:44,0:20:59,538
+2026,11,"Kaiser Permanente, Sacramento Medical Center",0:38:09,0:19:28,1544
+2026,11,"Kaiser Permanente, South Sacramento Medical Center",0:46:43,0:23:54,1584
 2026,11,Mercy General Hospital,0:36:08,0:20:46,880
-2026,11,Mercy Hospital of Folsom,0:30:03,0:17:49,386
-2026,11,Mercy San Juan Medical Center,0:33:43,0:20:44,1328
-2026,11,Methodist Hospital of Sacramento,0:29:40,0:18:43,947
+2026,11,Mercy Hospital of Folsom,0:30:05,0:17:51,387
+2026,11,Mercy San Juan Medical Center,0:33:47,0:20:46,1334
+2026,11,Methodist Hospital of Sacramento,0:29:38,0:18:42,951
 2026,11,Sacramento VA Medical Center,0:16:27,0:10:20,174
-2026,11,Sutter Medical Center - Sacramento,0:40:45,0:24:15,1944
+2026,11,Sutter Medical Center - Sacramento,0:40:40,0:24:16,1948
 2026,11,Sutter Roseville Medical Center,0:28:24,0:17:51,461
 2026,11,UC Davis Medical Center,0:25:29,0:15:50,1864
-2026,12,"Kaiser Permanente, Roseville Medical Center",0:27:30,0:16:58,244
-2026,12,"Kaiser Permanente, Sacramento Medical Center",0:38:40,0:18:17,616
-2026,12,"Kaiser Permanente, South Sacramento Medical Center",0:38:40,0:22:30,664
-2026,12,Mercy General Hospital,0:33:29,0:19:29,382
-2026,12,Mercy Hospital of Folsom,0:29:24,0:17:01,141
-2026,12,Mercy San Juan Medical Center,0:38:31,0:21:31,575
-2026,12,Methodist Hospital of Sacramento,0:25:13,0:16:28,371
-2026,12,Sacramento VA Medical Center,0:17:01,0:10:38,49
-2026,12,Sutter Medical Center - Sacramento,0:39:50,0:24:22,827
-2026,12,Sutter Roseville Medical Center,0:28:30,0:24:51,202
-2026,12,UC Davis Medical Center,0:29:50,0:16:52,727
+2026,12,"Kaiser Permanente, Roseville Medical Center",0:29:16,0:17:52,407
+2026,12,"Kaiser Permanente, Sacramento Medical Center",0:42:26,0:19:49,1022
+2026,12,"Kaiser Permanente, South Sacramento Medical Center",0:52:52,0:27:18,1018
+2026,12,Mercy General Hospital,0:35:19,0:19:52,676
+2026,12,Mercy Hospital of Folsom,0:28:19,0:16:52,232
+2026,12,Mercy San Juan Medical Center,0:43:56,0:23:17,977
+2026,12,Methodist Hospital of Sacramento,0:26:19,0:17:17,596
+2026,12,Sacramento VA Medical Center,0:18:11,0:10:41,90
+2026,12,Sutter Medical Center - Sacramento,0:38:57,0:23:58,1316
+2026,12,Sutter Roseville Medical Center,0:31:16,0:22:41,332
+2026,12,UC Davis Medical Center,0:28:37,0:16:42,1243
